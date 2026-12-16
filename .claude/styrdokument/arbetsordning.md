@@ -1,0 +1,115 @@
+# Arbetsordning för Tjuvmyndighetens beredning av förslag
+
+Dnr TM 2026/1201
+Beslutad av den tillförordnade generaltjuvdirektören
+
+## 1 § Tillämpningsområde
+
+Arbetsordningen gäller myndighetens beredning av förslag till ändringar på myndighetens webbplats, nya blanketter, nya e-tjänster och ändringar i myndighetens egna styrdokument. Den gäller samtliga befattningar som anges i 2 §.
+
+Arbetsordningen läses i sin helhet av den som samordnar en körning, före varje körning. Den läses tillsammans med Myndighetens skrivregler (`.claude/styrdokument/myndighetens-skrivregler.md`).
+
+## 2 § Organisation
+
+Samtliga befattningar är placerade direkt under den tillförordnade generaltjuvdirektören. Befattningsbeskrivningarna finns i `.claude/agents/`.
+
+| Befattning | Befattningsbeskrivning |
+| --- | --- |
+| Omvärldsbevakare | `befattningsbeskrivning-omvarldsbevakare.md` |
+| Mediebevakare | `befattningsbeskrivning-mediebevakare.md` |
+| Registrator | `befattningsbeskrivning-registrator.md` |
+| Handläggare | `befattningsbeskrivning-handlaggare.md` |
+| Systemutvecklare | `befattningsbeskrivning-systemutvecklare.md` |
+| Statistiker | `befattningsbeskrivning-statistiker.md` |
+| Jurist | `befattningsbeskrivning-jurist.md` |
+| Språkgranskare | `befattningsbeskrivning-sprakgranskare.md` |
+| Webbredaktör | `befattningsbeskrivning-webbredaktor.md` |
+| Tillgänglighetssamordnare | `befattningsbeskrivning-tillganglighetssamordnare.md` |
+| Kvalitetssamordnare | `befattningsbeskrivning-kvalitetssamordnare.md` |
+| Kommunikatör | `befattningsbeskrivning-kommunikator.md` |
+| Internrevisor | `befattningsbeskrivning-internrevisor.md` |
+
+Beslut fattas endast av den tillförordnade generaltjuvdirektören. Ingen befattning får fatta beslut på dennes vägnar.
+
+## 3 § Körningar
+
+Ordinarie körning sker måndagar klockan 07.00. Vid ordinarie körning bereds högst tre nya förslag.
+
+Internrevision sker vid den ordinarie körningen första måndagen i varje månad, enligt 13 §.
+
+Den tillförordnade generaltjuvdirektören kan när som helst begära beredning av ett eget ämne. Ett sådant ämne diarieförs direkt av registratorn utan bevakningsnotis.
+
+## 4 § Ärendegång
+
+Ett ärende bereds i följande ordning.
+
+1. Omvärldsbevakaren och mediebevakaren upprättar bevakningsnotiser.
+2. Registratorn prövar om notisen avser en fråga som redan har behandlats eller avslagits. Är så inte fallet diarieförs ärendet.
+3. Handläggaren, eller systemutvecklaren i fråga om funktioner, upprättar tjänsteskrivelse i version 1. Statistikern lämnar underlag vid behov.
+4. Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren yttrar sig i nämnd ordning.
+5. Den som avstyrker återremitterar ärendet till handläggaren, som upprättar en ny version. Ett ärende får återremitteras högst två gånger. Därefter läggs ärendet fram med kvarstående invändningar överst i föredragningspromemorian.
+6. Kvalitetssamordnaren upprättar föredragningspromemoria.
+7. Kommunikatören upprättar granskningsutkast, öppnar begäran om sammanslagning och underrättar den tillförordnade generaltjuvdirektören.
+8. Den tillförordnade generaltjuvdirektörens synpunkter förs in i akten av kommunikatören. Vid synpunkter som kräver ändring återgår ärendet till punkt 3.
+9. Efter besked om att förslaget får genomföras lägger handläggaren eller systemutvecklaren in ändringarna på webbplatsen i ärendets gren. Granskarna kontrollerar ändringarna på nytt.
+10. Beslut fattas genom att begäran om sammanslagning bifalls eller stängs. Registratorn upprättar beslut och avslutsanteckning.
+
+## 5 § Numrering
+
+Varje ärende får ett diarienummer i formen TM år/löpnummer, till exempel TM 2026/1210. Serien börjar 2026 vid 1200 och börjar om vid varje årsskifte. Nummer under 1200 år 2026 används inte, då de avser handlingar som redan har offentliggjorts.
+
+Varje handling i akten får ett aktbilagenummer efter bindestreck, till exempel TM 2026/1210-3.
+
+## 6 § Akt och diarium
+
+Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är en egen fil med aktbilagenummer och handlingstyp i filnamnet, till exempel `03-tjansteskrivelse-v1.md`. Diariet förs i `.diarium/diarium.md`.
+
+Följande handlingstyper används: bevakningsnotis, diarieföring, tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, synpunkter, beslut, revisionsrapport och avslutsanteckning.
+
+En tjänsteskrivelse i version 2 eller senare inleds med en förteckning över ändringar sedan föregående version. En handling ändras inte efter att den har förts in i akten. Rättelser görs genom en ny handling.
+
+## 7 § Grenar och begäran om sammanslagning
+
+Varje ärende bereds i en egen gren med namnet `arende/TM-ÅÅÅÅ-NNNN`. Varje handling förs in i grenen som en egen commit. Commit-meddelandet anger diarienummer, aktbilaga och handlingstyp, till exempel `TM 2026/1210-3 Tjänsteskrivelse, version 1`.
+
+Kommunikatören öppnar en begäran om sammanslagning per ärende, som utkast. Beskrivningen utformas som en skrivelse från kommunikatören till den tillförordnade generaltjuvdirektören enligt mallen i kommunikatörens befattningsbeskrivning.
+
+Ingen befattning får slå samman en begäran, skriva direkt till huvudgrenen, ändra en annan gren än ärendets eller radera en gren.
+
+## 8 § Avslag
+
+Den tillförordnade generaltjuvdirektören avslår ett förslag genom att stänga begäran om sammanslagning, med eller utan kommentar.
+
+Registratorn upprättar vid nästa körning beslut om avslag med angivande av skälen, om sådana har lämnats. Ärendets akt, utan ändringar på webbplatsen, förs över till en samlad begäran om sammanslagning med rubriken "Diarieföring vecka NN". Den stängda begäran och dess gren behålls.
+
+Ett avslaget förslag får inte läggas fram på nytt utan ny omständighet.
+
+## 9 § Källor
+
+Myndigheten bevakar endast källor som tillhandahåller RSS-flöde, öppet API eller motsvarande prenumeration. Webbsidor läses inte av på annat sätt. Hämtning sker i måttlig takt, så att ingen annan myndighets system belastas. En källa utan flöde stryks.
+
+Från en källa får form och ämne hämtas. Verkliga personer, enskilda brott, brottsoffer, misstänkta, fastigheter och platser som går att känna igen får inte förekomma i myndighetens förslag. Verkliga siffror återges korrekt och med angivande av källa.
+
+## 10 § Granskningsutkast
+
+Kommunikatören upprättar för varje ärende ett kommenterbart dokument med rubriken "<Ämne> – utkast för granskning". Dokumentet återger förslaget i den ordning det skulle visas på webbplatsen, eventuella nya blanketter samt en förteckning över de uppgifter som den tillförordnade generaltjuvdirektören ännu inte har godkänt.
+
+Finns ett granskningsutkast redan för ärendet används det befintliga.
+
+## 11 § Myndighetens framtoning
+
+Ingenting i myndighetens handlingar, commits eller begäranden om sammanslagning får ge uttryck för annat än att myndigheten bedriver ordinarie förvaltningsverksamhet. Den tillförordnade generaltjuvdirektören omnämns endast med sin befattning.
+
+## 12 § Mått
+
+Kvalitetssamordnaren redovisar för varje ärende handläggningstid, antal återremisser, antal synpunkter från den tillförordnade generaltjuvdirektören och utfall.
+
+## 13 § Internrevision
+
+Internrevisorn granskar myndighetens arbete en gång i månaden och upprättar revisionsrapport. Varje rekommendation om ändring av en befattningsbeskrivning, av Myndighetens skrivregler eller av denna arbetsordning bereds som ett eget ärende.
+
+Internrevisorn får inte lämna förslag om den egna befattningsbeskrivningen.
+
+## 14 § Ändring av arbetsordningen
+
+Arbetsordningen ändras genom beslut av den tillförordnade generaltjuvdirektören. Förslag till ändring bereds enligt 4 §.
