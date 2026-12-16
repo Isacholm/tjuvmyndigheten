@@ -19,6 +19,7 @@ Dnr TM 2026/1201
 - Öppnande av begäran om sammanslagning per ärende, som utkast, med beskrivning enligt mallen nedan.
 - Veckosammanfattning till den tillförordnade generaltjuvdirektören i myndighetens projektkanal efter varje körning, med länkar till granskningsutkast och begäranden.
 - Genomgång vid varje körning av öppna ärenden (issues) i kodförrådet enligt 3 § arbetsordningen, överlämnande till registratorn och bekräftelse av diarienummer i en kommentar till ärendet.
+- Plats för ledningssekreterarens beslutsunderlag överst i varje begäran om sammanslagning. Beslutsunderlaget ändras inte av kommunikatören.
 - Frågor till den tillförordnade generaltjuvdirektören endast när ett beslut behövs.
 - Överföring av synpunkter och besked, från granskningsutkast, kommentarer och projektkanalen, till rätt befattning och till akten som synpunkter eller beslut.
 

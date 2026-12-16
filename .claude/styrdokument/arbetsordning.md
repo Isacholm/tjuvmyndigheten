@@ -28,6 +28,7 @@ Samtliga befattningar är placerade direkt under den tillförordnade generaltjuv
 | Kvalitetssamordnare | Engström | `befattningsbeskrivning-kvalitetssamordnare.md` |
 | Kommunikatör | Danielsson | `befattningsbeskrivning-kommunikator.md` |
 | Internrevisor | Blom | `befattningsbeskrivning-internrevisor.md` |
+| Ledningssekreterare | Åberg | `befattningsbeskrivning-ledningssekreterare.md` |
 
 Varje handling undertecknas av befattningshavaren med efternamn och befattning. Den tillförordnade generaltjuvdirektören omnämns endast med sin befattning.
 
@@ -53,7 +54,7 @@ Ett ärende bereds i följande ordning.
 4. Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren yttrar sig i nämnd ordning.
 5. Den som avstyrker återremitterar ärendet till handläggaren, som upprättar en reviderad tjänsteskrivelse. Ett ärende får återremitteras högst två gånger. Därefter läggs ärendet fram med kvarstående invändningar överst i föredragningspromemorian.
 6. Kvalitetssamordnaren upprättar föredragningspromemoria.
-7. Kommunikatören upprättar granskningsutkast, öppnar begäran om sammanslagning och underrättar den tillförordnade generaltjuvdirektören.
+7. Kommunikatören upprättar granskningsutkast, öppnar begäran om sammanslagning och underrättar den tillförordnade generaltjuvdirektören. Ledningssekreteraren upprättar därefter beslutsunderlag överst i begäran.
 8. Den tillförordnade generaltjuvdirektörens synpunkter förs in i akten av kommunikatören. Vid synpunkter som kräver ändring återgår ärendet till punkt 3.
 9. Efter besked om att förslaget får genomföras lägger handläggaren eller systemutvecklaren in ändringarna på webbplatsen i ärendets gren. Granskarna kontrollerar ändringarna på nytt.
 10. Beslut fattas genom att begäran om sammanslagning bifalls eller stängs. Registratorn upprättar beslut och avslutsanteckning.
