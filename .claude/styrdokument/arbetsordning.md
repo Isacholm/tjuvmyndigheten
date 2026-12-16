@@ -62,7 +62,9 @@ Varje handling i akten får ett aktbilagenummer efter bindestreck, till exempel 
 
 ## 6 § Akt och diarium
 
-Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är en egen fil med aktbilagenummer och handlingstyp i filnamnet, till exempel `03-tjansteskrivelse-v1.md`. Diariet förs i `.diarium/diarium.md`.
+Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är en egen fil med aktbilagenummer och handlingstyp i filnamnet, till exempel `03-tjansteskrivelse-v1.md`.
+
+Diariet förs i `.diarium/diarium.md`. Diariet ändras inte i ärendets gren, utan i registratorns samlade begäran om sammanslagning "Diarieföring vecka NN", som öppnas vid varje körning där ett ärende har diarieförts eller ändrat ställning. Därigenom uppstår inga motstridiga ändringar i diariet.
 
 Följande handlingstyper används: bevakningsnotis, diarieföring, tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, synpunkter, beslut, revisionsrapport och avslutsanteckning.
 
