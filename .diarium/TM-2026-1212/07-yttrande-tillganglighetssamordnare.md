@@ -3,7 +3,7 @@
 Dnr: TM 2026/1212-7
 Datum: 2026-12-16
 Ärendemening: Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1212-3)
+Avser: Tjänsteskrivelse (TM 2026/1212-3)
 
 Förslaget har prövats mot WCAG 2.1 AA och mot webbplatsens lägen Lättläst, Lyssna och Teckenspråk, enligt Myndighetens skrivregler punkterna 17 och 18. Prövningen omfattar posten i NEWS i den lydelse som framgår av tjänsteskrivelsen avsnitt 3, med de ändringar som föreslås av juristen, språkgranskaren och webbredaktören (TM 2026/1212-4, TM 2026/1212-5 och TM 2026/1212-6).
 

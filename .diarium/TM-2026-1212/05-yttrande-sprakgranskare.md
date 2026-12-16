@@ -3,7 +3,7 @@
 Dnr: TM 2026/1212-5
 Datum: 2026-12-16
 Ärendemening: Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1212-3)
+Avser: Tjänsteskrivelse (TM 2026/1212-3)
 
 Förslaget har granskats mot Myndighetens skrivregler, regel för regel, och mot klarspråkslagens krav på vårdat, enkelt och begripligt språk. Juristens yttrande (TM 2026/1212-4) har beaktats. Lydelseförslagen nedan förutsätter att juristens ändringar genomförs.
 
@@ -63,7 +63,7 @@ Förslaget har granskats mot Myndighetens skrivregler, regel för regel, och mot
 
 ## Ställningstagande
 
-Språkgranskaren tillstyrker förslaget med ändringar. Befattningshavarnas efternamn bör strykas enligt iakttagelse 3, och lydelserna enligt iakttagelserna 1, 2, 4 och 8–10 bör föras in i en tjänsteskrivelse i version 2. Ändringarna är av redaktionell art och förutsätter inte återremiss.
+Språkgranskaren tillstyrker förslaget med ändringar. Befattningshavarnas efternamn bör strykas enligt iakttagelse 3, och lydelserna enligt iakttagelserna 1, 2, 4 och 8–10 bör föras in i en reviderad tjänsteskrivelse. Ändringarna är av redaktionell art och förutsätter inte återremiss.
 
 Hedlund
 Språkgranskare

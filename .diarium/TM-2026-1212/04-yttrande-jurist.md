@@ -3,7 +3,7 @@
 Dnr: TM 2026/1212-4
 Datum: 2026-12-16
 Ärendemening: Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1212-3)
+Avser: Tjänsteskrivelse (TM 2026/1212-3)
 
 Förslaget har prövats mot förordningen (TJUVFS 2026:404) med instruktion för Tjuvmyndigheten, paragraf för paragraf i den mån paragrafen har betydelse för förslaget, och mot de uppgifter som myndigheten tidigare har offentliggjort på sidan Om myndigheten, i SERVICES och i NEWS i `assets/site.js`. Därutöver har förslaget stämts av mot den inkomna skrivelsen (TM 2026/1212-1) och diariet.
 

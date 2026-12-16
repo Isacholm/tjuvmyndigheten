@@ -17,7 +17,7 @@ Dnr TM 2026/1201
 
 - Genomgång av webbplatsens befintliga sidor, blanketter och nyheter som rör ärendet, före första versionen.
 - Upprättande av tjänsteskrivelse med förslaget i den ordning det ska visas på webbplatsen, eventuella nya blanketter och nyheter i formatet för NEWS i `assets/site.js`.
-- Upprättande av ny version efter återremiss eller synpunkter, inledd med förteckning över ändringar.
+- Upprättande av reviderad tjänsteskrivelse efter återremiss eller synpunkter, inledd med förteckning över ändringar.
 - Inläggning av ändringarna i ärendets gren efter besked från den tillförordnade generaltjuvdirektören.
 
 **Befogenheter.** Handläggaren får inte lägga in ändringar på webbplatsen före besked. Handläggaren yttrar sig inte över sitt eget förslag.

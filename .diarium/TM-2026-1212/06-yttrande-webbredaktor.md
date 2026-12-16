@@ -3,7 +3,7 @@
 Dnr: TM 2026/1212-6
 Datum: 2026-12-16
 Ärendemening: Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1212-3)
+Avser: Tjänsteskrivelse (TM 2026/1212-3)
 
 Förslaget har prövats mot webbplatsens uppbyggnad i dess nuvarande lydelse på huvudgrenen: registret NEWS och funktionerna `renderNews` och `renderNewsArticles` i `assets/site.js`, sidorna Nyheter (`nyheter.html`), Startsida (`index.html`) och Om myndigheten (`om-myndigheten.html`), registret SERVICES samt `tools/teckensprak.mjs`. Prövningen omfattar även förhållandet till de samtidigt beredda ärendena TM 2026/1210 och TM 2026/1211. Juristens och språkgranskarens yttranden (TM 2026/1212-4 och TM 2026/1212-5) har beaktats. Innehållsliga frågor som har prövats av juristen och språkgranskaren prövas inte på nytt.
 
@@ -19,7 +19,7 @@ Förslaget har prövats mot webbplatsens uppbyggnad i dess nuvarande lydelse på
 
 4. **Ordning.** Funktionerna sorterar inte posterna, utan visar dem i den ordning de står i registret. Posten ska därför föras in först i NEWS, före posten daterad 2026-10-23, i enlighet med tjänsteskrivelsen. Publiceras även pressmeddelandet i TM 2026/1210 ska posterna stå i fallande datumordning.
 
-5. **Hänvisning till TM 2026/1211.** Tjänsteskrivelsen avsnitt 3 anger att datumet inte får sammanfalla med de pressmeddelanden som bereds i TM 2026/1210 och TM 2026/1211. TM 2026/1211 innehåller ingen post i NEWS (TM 2026/1211-6, iakttagelse 20). Hänvisningen bör i version 2 avse endast TM 2026/1210.
+5. **Hänvisning till TM 2026/1211.** Tjänsteskrivelsen avsnitt 3 anger att datumet inte får sammanfalla med de pressmeddelanden som bereds i TM 2026/1210 och TM 2026/1211. TM 2026/1211 innehåller ingen post i NEWS (TM 2026/1211-6, iakttagelse 20). Hänvisningen bör i den reviderade tjänsteskrivelsen avse endast TM 2026/1210.
 
 6. **Kodens form.** Fältet `body` inleds med `<p>`, varför `renderNewsArticles` återger texten som HTML utan att omsluta den med ett ytterligare stycke. Texten står mellan grava accenter, i likhet med posterna den 22 och 23 oktober 2026, och innehåller varken grava accenter eller teckenföljden `${`. Indraget följer befintliga poster. Posten kan föras in utan ändring av funktionerna.
 
@@ -29,7 +29,7 @@ Förslaget har prövats mot webbplatsens uppbyggnad i dess nuvarande lydelse på
 
 8. **Förteckningen.** En punktlista (`ul`) kan föras in i `body` och visas med webbplatsens allmänna uppställning för listor i huvudinnehållet. Någon särskild formatering för listor i nyheter finns inte och behövs inte. Uppställningen med inledande befattning i `strong` överensstämmer med listorna på sidan Döda brevlådor. Förteckningen blir den första punktlistan i en nyhet. Stryks efternamnen enligt språkgranskarens iakttagelse 3 inleds varje punkt med `<strong>Omvärldsbevakare.</strong>` och så vidare. Uppställningen påverkas inte i övrigt.
 
-9. **Fotnoter på webbplatsen.** Tjänsteskrivelsen avsnitt 4 anger att fotnoter inte förekommer tidigare på webbplatsen. Uppgiften är inte riktig. Tabell 4.2b på sidan Om myndigheten (`assets/statistik.js`) har noter markerade med tecknen ¹–³, ställda i ett stycke med radbrytning (`<br>`) mellan noterna. Fotnoter har däremot inte tidigare förekommit i en nyhet. Uppgiften bör rättas i version 2.
+9. **Fotnoter på webbplatsen.** Tjänsteskrivelsen avsnitt 4 anger att fotnoter inte förekommer tidigare på webbplatsen. Uppgiften är inte riktig. Tabell 4.2b på sidan Om myndigheten (`assets/statistik.js`) har noter markerade med tecknen ¹–³, ställda i ett stycke med radbrytning (`<br>`) mellan noterna. Fotnoter har däremot inte tidigare förekommit i en nyhet. Uppgiften bör rättas i den reviderade tjänsteskrivelsen.
 
 10. **Fotnoternas uppställning.** Den föreslagna uppställningen, med markering i `<sup>` och fotnoterna i ett avslutande stycke med `<small>` och `<br>`, kan återges av befintlig kod. Uppställningen motsvarar noterna till tabell 4.2b, med den skillnaden att markeringen görs med siffra i `<sup>` i stället för med upphöjda tecken. Valet prövas av tillgänglighetssamordnaren. Fotnoterna numreras inom varje nyhet. Sedan fotnot 1 har strukits enligt juristens iakttagelse 5 numreras fotnoterna 1 och 2, både i texten och i fotnotsstycket, enligt språkgranskarens iakttagelse 8. Fotnotsstycket bör stå sist i nyheten.
 
@@ -65,7 +65,7 @@ Förslaget har prövats mot webbplatsens uppbyggnad i dess nuvarande lydelse på
 
 Webbredaktören tillstyrker förslaget med ändringar.
 
-Posten förs in först i NEWS i `assets/site.js`, före posten daterad 2026-10-23, med ett datum som inte sammanfaller med datumet för en annan post och som inte är tidigare än sammanslagningen i TM 2026/1201. Ändringen omfattar `assets/site.js` och `assets/teckensprak-data.js`. I tjänsteskrivelsen i version 2 bör iakttagelserna 5, 9, 10, 12 och 15 beaktas. Iakttagelse 16 beaktas i samband med granskarnas förnyade kontroll enligt 4 § 9 arbetsordningen.
+Posten förs in först i NEWS i `assets/site.js`, före posten daterad 2026-10-23, med ett datum som inte sammanfaller med datumet för en annan post och som inte är tidigare än sammanslagningen i TM 2026/1201. Ändringen omfattar `assets/site.js` och `assets/teckensprak-data.js`. I den reviderade tjänsteskrivelsen bör iakttagelserna 5, 9, 10, 12 och 15 beaktas. Iakttagelse 16 beaktas i samband med granskarnas förnyade kontroll enligt 4 § 9 arbetsordningen.
 
 Forsberg
 Webbredaktör

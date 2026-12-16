@@ -2,7 +2,7 @@
 
 Dnr: TM 2026/1212-8
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1212-3)
+Avser: Tjänsteskrivelse (TM 2026/1212-3)
 Ärendemening: Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare
 
 ## Kvarstående invändningar
@@ -19,9 +19,9 @@ Förslaget avser en ny post av typen Pressmeddelande först i registret NEWS i `
 
 ## Beredning
 
-Kommunikatören har upprättat tjänsteskrivelse i version 1 (aktbilaga 3). Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren har yttrat sig i nämnd ordning och samtliga tillstyrkt med ändringar (aktbilagorna 4–7). Språkgranskaren anger att ändringarna är av redaktionell art och inte förutsätter återremiss.
+Kommunikatören har upprättat tjänsteskrivelse (aktbilaga 3). Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren har yttrat sig i nämnd ordning och samtliga tillstyrkt med ändringar (aktbilagorna 4–7). Språkgranskaren anger att ändringarna är av redaktionell art och inte förutsätter återremiss.
 
-Någon tjänsteskrivelse i version 2 har inte upprättats. Granskarnas ändringar redovisas därför nedan som villkor, som förs in när ändringarna läggs in på webbplatsen i ärendets gren enligt 4 § 9 arbetsordningen. Granskarna kontrollerar därvid att villkoren har förts in.
+Någon reviderad tjänsteskrivelse har inte upprättats. Granskarnas ändringar redovisas därför nedan som villkor, som förs in när ändringarna läggs in på webbplatsen i ärendets gren enligt 4 § 9 arbetsordningen. Granskarna kontrollerar därvid att villkoren har förts in.
 
 ## Villkor som förs in vid genomförandet
 
@@ -159,7 +159,7 @@ Förhållandet mellan skrivreglerna punkt 14 och WCAG 2.4.4 och tecken som inte 
 
 Den tillförordnade generaltjuvdirektören föreslås
 
-1. besluta i enlighet med tjänsteskrivelsen i version 1 (aktbilaga 3) med de villkor som redovisas under Villkor som förs in vid genomförandet, och därvid godkänna punkterna 1–6, 8–10 och 12 under Uppgifter för ställningstagande,
+1. besluta i enlighet med tjänsteskrivelsen (aktbilaga 3) med de villkor som redovisas under Villkor som förs in vid genomförandet, och därvid godkänna punkterna 1–6, 8–10 och 12 under Uppgifter för ställningstagande,
 2. ta ställning till punkt 7 genom att välja alternativ A eller alternativ B,
 3. besluta i enlighet med förslagen under punkterna 11 och 14,
 4. fastställa nyhetens datum enligt punkt 13 och därvid anteckna att nyheten inte publiceras före sammanslagningen i TM 2026/1201,
