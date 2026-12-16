@@ -49,7 +49,7 @@ Villkoren 1–10, 13 och 16 avser nyhetens lydelse och uppmärkning. Villkoren 3
 
 ### Rättelser av tjänsteskrivelsen
 
-En handling ändras inte efter att den har förts in i akten (6 § arbetsordningen). Följande uppgifter i tjänsteskrivelsen är enligt webbredaktören inte riktiga och antecknas här i stället för i en version 2.
+En handling ändras inte efter att den har förts in i akten (6 § arbetsordningen). Följande uppgifter i tjänsteskrivelsen är enligt webbredaktören inte riktiga och antecknas här i stället för i en reviderad tjänsteskrivelse.
 
 1. Avsnitt 3: Hänvisningen till pressmeddelandet i TM 2026/1211 avser ingen post, då TM 2026/1211 inte innehåller någon post i NEWS (webbredaktören, iakttagelse 5).
 2. Avsnitt 4: Fotnoter förekommer tidigare på webbplatsen, i noterna till tabell 4.2b på sidan Om myndigheten. Fotnoter har inte tidigare förekommit i en nyhet (webbredaktören, iakttagelse 9).
