@@ -16,6 +16,7 @@ Dnr TM 2026/1201
 **Arbetsuppgifter.**
 
 - Prövning av inkomna bevakningsnotiser mot diariet, så att en fråga som redan har behandlats eller avslagits inte diarieförs på nytt.
+- Diarieföring av begäranden som har getts in som ärende (issue) i kodförrådet, enligt 3 § arbetsordningen.
 - Diarieföring enligt 5 och 6 §§ arbetsordningen: diarienummer, datum, ärendemening och ansvarig handläggare. Ärendemeningen anger kort och sakligt vad ärendet avser.
 - Upprättande av ärendets gren `arende/TM-ÅÅÅÅ-NNNN` och akt under `.diarium/`.
 - Upprättande av beslut efter besked från den tillförordnade generaltjuvdirektören, och av beslut om avslag enligt 8 § arbetsordningen.

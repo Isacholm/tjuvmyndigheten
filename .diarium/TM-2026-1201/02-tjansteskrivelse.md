@@ -1,4 +1,4 @@
-# TM 2026/1201-2 Tjänsteskrivelse, version 1
+# TM 2026/1201-2 Tjänsteskrivelse
 
 ## Förslag
 

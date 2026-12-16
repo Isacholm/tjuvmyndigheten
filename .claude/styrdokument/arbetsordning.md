@@ -41,15 +41,17 @@ Internrevision sker vid den ordinarie körningen första måndagen i varje måna
 
 Den tillförordnade generaltjuvdirektören kan när som helst begära beredning av ett eget ämne. Ett sådant ämne diarieförs direkt av registratorn utan bevakningsnotis.
 
+Begäran om beredning kan ges in som ärende (issue) i myndighetens kodförråd. Endast ärenden som har öppnats av kodförrådets ägarkonto tas upp. Övriga inkomna ärenden lämnas utan åtgärd och besvaras inte. Vid varje körning går kommunikatören igenom öppna ärenden, och registratorn diarieför varje begäran som inkommen skrivelse med eget diarienummer. Kommunikatören bekräftar diarienumret i en kommentar till ärendet och hänvisar till begäran om sammanslagning när en sådan har öppnats. Ärendet i kodförrådet stängs när beslut har fattats. Sådana begäranden räknas inte in i de tre förslag som bereds vid ordinarie körning.
+
 ## 4 § Ärendegång
 
 Ett ärende bereds i följande ordning.
 
 1. Omvärldsbevakaren och mediebevakaren upprättar bevakningsnotiser.
 2. Registratorn prövar om notisen avser en fråga som redan har behandlats eller avslagits. Är så inte fallet diarieförs ärendet.
-3. Handläggaren, eller systemutvecklaren i fråga om funktioner, upprättar tjänsteskrivelse i version 1. Statistikern lämnar underlag vid behov.
+3. Handläggaren, eller systemutvecklaren i fråga om funktioner, upprättar tjänsteskrivelse. Statistikern lämnar underlag vid behov.
 4. Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren yttrar sig i nämnd ordning.
-5. Den som avstyrker återremitterar ärendet till handläggaren, som upprättar en ny version. Ett ärende får återremitteras högst två gånger. Därefter läggs ärendet fram med kvarstående invändningar överst i föredragningspromemorian.
+5. Den som avstyrker återremitterar ärendet till handläggaren, som upprättar en reviderad tjänsteskrivelse. Ett ärende får återremitteras högst två gånger. Därefter läggs ärendet fram med kvarstående invändningar överst i föredragningspromemorian.
 6. Kvalitetssamordnaren upprättar föredragningspromemoria.
 7. Kommunikatören upprättar granskningsutkast, öppnar begäran om sammanslagning och underrättar den tillförordnade generaltjuvdirektören.
 8. Den tillförordnade generaltjuvdirektörens synpunkter förs in i akten av kommunikatören. Vid synpunkter som kräver ändring återgår ärendet till punkt 3.
@@ -64,17 +66,17 @@ Varje handling i akten får ett aktbilagenummer efter bindestreck, till exempel 
 
 ## 6 § Akt och diarium
 
-Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är en egen fil med aktbilagenummer och handlingstyp i filnamnet, till exempel `03-tjansteskrivelse-v1.md`.
+Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är en egen fil med aktbilagenummer och handlingstyp i filnamnet, till exempel `03-tjansteskrivelse.md`.
 
 Diariet förs i `.diarium/diarium.md`. Diariet ändras inte i ärendets gren, utan i registratorns samlade begäran om sammanslagning "Diarieföring vecka NN", som öppnas vid varje körning där ett ärende har diarieförts eller ändrat ställning. Därigenom uppstår inga motstridiga ändringar i diariet.
 
-Följande handlingstyper används: bevakningsnotis, diarieföring, tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, synpunkter, beslut, revisionsrapport och avslutsanteckning.
+Följande handlingstyper används: inkommen skrivelse, bevakningsnotis, diarieföring, tjänsteskrivelse, reviderad tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, synpunkter, beslut, revisionsrapport och avslutsanteckning.
 
-En tjänsteskrivelse i version 2 eller senare inleds med en förteckning över ändringar sedan föregående version. En handling ändras inte efter att den har förts in i akten. Rättelser görs genom en ny handling.
+En reviderad tjänsteskrivelse inleds med en förteckning över ändringar i förhållande till föregående tjänsteskrivelse. En handling ändras inte efter att den har förts in i akten. Rättelser görs genom en ny handling.
 
 ## 7 § Grenar och begäran om sammanslagning
 
-Varje ärende bereds i en egen gren med namnet `arende/TM-ÅÅÅÅ-NNNN`. Varje handling förs in i grenen som en egen commit. Commit-meddelandet anger diarienummer, aktbilaga och handlingstyp, till exempel `TM 2026/1210-3 Tjänsteskrivelse, version 1`.
+Varje ärende bereds i en egen gren med namnet `arende/TM-ÅÅÅÅ-NNNN`. Varje handling förs in i grenen som en egen commit. Commit-meddelandet anger diarienummer, aktbilaga och handlingstyp, till exempel `TM 2026/1210-3 Tjänsteskrivelse`.
 
 Kommunikatören öppnar en begäran om sammanslagning per ärende, som utkast. Beskrivningen utformas som en skrivelse från kommunikatören till den tillförordnade generaltjuvdirektören enligt mallen i kommunikatörens befattningsbeskrivning.
 
