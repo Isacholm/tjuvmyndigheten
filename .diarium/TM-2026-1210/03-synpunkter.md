@@ -32,3 +32,7 @@ Synpunkterna har lämnats i granskningsutkastet mellan den 6 och 16 december 202
 4. Pressmeddelandet och dess datum.
 5. Schablonbeloppet och taket i TMV 304.
 6. Samtliga ändringar under punkt 4 i tjänsteskrivelsen.
+
+Antecknat av
+Danielsson
+Kommunikatör

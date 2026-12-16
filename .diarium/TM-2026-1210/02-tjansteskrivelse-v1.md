@@ -96,3 +96,6 @@ Särskilda uppgifter (del G):
 8. Ruttplanering: länk till TMV 803.
 9. Belysning: "ska släckas" ändras till "bör släckas".
 10. TMV 304: länk till blankettsidan.
+
+Bergström
+Handläggare
