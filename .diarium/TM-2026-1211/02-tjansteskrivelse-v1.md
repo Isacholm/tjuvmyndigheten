@@ -42,3 +42,6 @@ Kort beskrivning: Begäran om utdrag ur myndighetens förteckning över tillgrep
 2. Skälig anpassning: hänvisning "(TMV 803)" efter tillgreppskalendern.
 3. Skälig anpassning: tillägg "Anpassningen sker genom tilldelning och schemaläggning enligt 3 § TJUVFS 2026:404 och utgör därmed inte medverkan i den mening som avses i 4 §."
 4. TMV 110: tillägg "Behöver sökanden hjälp att fylla i ansökan kan bilaga Begär hjälp att fylla i blankett (TMV 910) fogas till ansökan."
+
+Bergström
+Handläggare

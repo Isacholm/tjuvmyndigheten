@@ -20,3 +20,7 @@ Synpunkterna har lämnats mellan den 6 och 16 december 2026 och förts över til
 3. TMV 110 i sin helhet, inklusive handläggningstiden 22 månader.
 4. Handläggningstiden 16 månader för TMV 807.
 5. Samtliga ändringar under punkt 4 i tjänsteskrivelsen.
+
+Antecknat av
+Danielsson
+Kommunikatör
