@@ -2,7 +2,7 @@
 
 Dnr: TM 2026/1210-6
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1210-2)
+Avser: Tjänsteskrivelse (TM 2026/1210-2)
 
 ## Ställningstagande
 
@@ -12,7 +12,7 @@ Förslaget är i huvudsak skrivet i myndighetens ton och följer skrivreglerna i
 
 Av ändringsförslagen under punkt 4 i tjänsteskrivelsen tillstyrks punkterna 4.1, 4.4, 4.8, 4.9 och 4.10. Punkterna 4.5, 4.6 och 4.7 avstyrks. Mot punkterna 4.2 och 4.3 har språkgranskaren ingen erinran i språkligt hänseende; punkt 4.3 har avstyrkts av juristen.
 
-Ärendet har återremitterats till handläggaren genom statistikerns yttrande (TM 2026/1210-4). Språkgranskaren återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i tjänsteskrivelsen i version 2. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (TM 2026/1210-3) bör redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
+Ärendet har återremitterats till handläggaren genom statistikerns yttrande (TM 2026/1210-4). Språkgranskaren återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i den reviderade tjänsteskrivelsen. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (TM 2026/1210-3) bör redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
 
 Granskningen har gjorts regel för regel mot Myndighetens skrivregler, med ledning av tonläget på sidorna Om myndigheten och Döda brevlådor, myndighetsinstruktionen (TJUVFS 2026:404), blankettförteckningen och blankett TMV 302. Även uppgifter som har godkänts har granskats. Statistikerns och juristens föreslagna lydelser har granskats i samma ordning.
 

@@ -2,14 +2,14 @@
 
 Dnr: TM 2026/1210-9
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1210-2)
+Avser: Tjänsteskrivelse (TM 2026/1210-2)
 Ärendemening: Myndighetens miljöarbete och uppdrag att främja stöld av fossilfria färdmedel
 
 ## Återremiss
 
 Ärendet har återremitterats till handläggaren genom statistikerns yttrande (aktbilaga 4), enligt 4 § 5 arbetsordningen. Statistikern har avstyrkt förslaget.
 
-Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren har tillstyrkt förslaget med ändringar (aktbilagorna 5–8). Ingen av dem har återremitterat ärendet särskilt. Samtliga förutsätter att ändringarna beaktas i tjänsteskrivelsen i version 2.
+Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren har tillstyrkt förslaget med ändringar (aktbilagorna 5–8). Ingen av dem har återremitterat ärendet särskilt. Samtliga förutsätter att ändringarna beaktas i den reviderade tjänsteskrivelsen.
 
 Återremissen är den första i ärendet. Ett ärende får återremitteras högst två gånger. Återremitteras ärendet ytterligare en gång läggs det därefter fram med kvarstående invändningar överst i föredragningspromemorian.
 
@@ -59,7 +59,7 @@ Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren har 
 
 ## Fortsatt handläggning
 
-Handläggaren upprättar tjänsteskrivelse i version 2. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (aktbilaga 3) redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
+Handläggaren upprättar reviderad tjänsteskrivelse. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (aktbilaga 3) redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
 
 Nyström
 Registrator

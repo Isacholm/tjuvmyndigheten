@@ -1,13 +1,13 @@
-# TM 2026/1210-10 Tjänsteskrivelse, version 2
+# TM 2026/1210-10 Reviderad tjänsteskrivelse
 
 Dnr: TM 2026/1210-10
 Datum: 2026-12-16
 Avser: Myndighetens miljöarbete och uppdrag att främja stöld av fossilfria färdmedel
-Föregående version: TM 2026/1210-2. Återremiss: TM 2026/1210-9.
+Föregående tjänsteskrivelse: TM 2026/1210-2. Återremiss: TM 2026/1210-9.
 
-Versionen har upprättats efter återremiss genom statistikerns yttrande (aktbilaga 4) och med beaktande av yttrandena från juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren (aktbilagorna 5–8). Förslaget återges i sin helhet, i den ordning det ska visas på webbplatsen. Text som ska publiceras återges som citat. Uppgifter som avviker från vad den tillförordnade generaltjuvdirektören har godkänt (aktbilaga 3) redovisas i avsnitt 6.
+Den reviderade tjänsteskrivelsen har upprättats efter återremiss genom statistikerns yttrande (aktbilaga 4) och med beaktande av yttrandena från juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren (aktbilagorna 5–8). Förslaget återges i sin helhet, i den ordning det ska visas på webbplatsen. Text som ska publiceras återges som citat. Uppgifter som avviker från vad den tillförordnade generaltjuvdirektören har godkänt (aktbilaga 3) redovisas i avsnitt 6.
 
-## Förteckning över ändringar sedan version 1
+## Förteckning över ändringar i förhållande till den ursprungliga tjänsteskrivelsen
 
 1. Stycket om uppdraget har omformulerats. Förbehållet står som en egen mening sist i stycket, hänvisningar till 1 och 2 §§ TJUVFS 2026:404 har förts in och meningen om Regeringskansliets bekräftelse har strukits.
 2. Miljömålstabellen: andelar anges i ord, raden om digitala stöldgodsdeklarationer har fått ny lydelse, raden om nyproduktion anges som minskning utan ordet "onödig", statusuppgifterna har ändrats så att de kan beläggas och tabelltexten anger tidpunkt och bedömningens art.
@@ -20,7 +20,7 @@ Versionen har upprättats efter återremiss genom statistikerns yttrande (aktbil
 9. Pressmeddelandet har ny rubrik och ny lydelse och återges även i formatet för NEWS.
 10. Blankett TMV 304 ges in som bilaga till stöldgodsdeklarationen. Kort beskrivning, fältbenämningen för tätad yta och svarsalternativen för underrättelse av fastighetsägaren har ändrats.
 11. Ny följdändring på sidan Arbeta som tjuv (avsnitt 4).
-12. Ändringsförslagen i avsnitt 4 i version 1 har prövats. Punkterna 4.1, 4.4, 4.8, 4.9 och 4.10 har arbetats in, punkt 4.2 delvis. Punkterna 4.3, 4.5, 4.6 och 4.7 har inte arbetats in. Skälen anges i avsnitt 7.
+12. Ändringsförslagen i avsnitt 4 i den ursprungliga tjänsteskrivelsen har prövats. Punkterna 4.1, 4.4, 4.8, 4.9 och 4.10 har arbetats in, punkt 4.2 delvis. Punkterna 4.3, 4.5, 4.6 och 4.7 har inte arbetats in. Skälen anges i avsnitt 7.
 
 ## 1. Om myndigheten: ny rubrik Miljöarbete
 
@@ -188,7 +188,7 @@ Följande uppgifter avviker från vad den tillförordnade generaltjuvdirektören
 
 ### b) Uppgifter som ännu inte har godkänts
 
-Följande uppgifter har inte godkänts enligt aktbilaga 3 eller har tillkommit i denna version.
+Följande uppgifter har inte godkänts enligt aktbilaga 3 eller har tillkommit i denna tjänsteskrivelse.
 
 1. Inledningen till råden, med den nya hänvisningen till 3 § TJUVFS 2026:404 (Ej godkänt punkt 1).
 2. Statuskolumnen och tabelltexten i miljömålstabellen, i ny lydelse (Ej godkänt punkt 3).
@@ -198,7 +198,7 @@ Följande uppgifter har inte godkänts enligt aktbilaga 3 eller har tillkommit i
 6. Länken "Läs pressmeddelandet" sist i avsnittet.
 7. Följdändringen på sidan Arbeta som tjuv (avsnitt 4).
 8. Rubrikens placering omedelbart före Tjuvombudsmannen och den inbördes ordningen i förhållande till TM 2026/1211 (jämför TM 2026/1211-3, Ej godkänt punkt 2).
-9. Ändringsförslagen 4.1, 4.2 (i fråga om TMV 301), 4.4, 4.8, 4.9 och 4.10 i version 1, som har arbetats in (Ej godkänt punkt 6).
+9. Ändringsförslagen 4.1, 4.2 (i fråga om TMV 301), 4.4, 4.8, 4.9 och 4.10 i den ursprungliga tjänsteskrivelsen, som har arbetats in (Ej godkänt punkt 6).
 
 ## 7. Redovisning av yttranden
 

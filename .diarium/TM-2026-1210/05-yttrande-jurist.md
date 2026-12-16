@@ -2,7 +2,7 @@
 
 Dnr: TM 2026/1210-5
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1210-2)
+Avser: Tjänsteskrivelse (TM 2026/1210-2)
 
 ## Ställningstagande
 
@@ -12,7 +12,7 @@ Förslaget innebär inte att myndigheten själv bedriver tillgreppsverksamhet, m
 
 Av ändringsförslagen under punkt 4 i tjänsteskrivelsen tillstyrks punkterna 4.1, 4.4, 4.8, 4.9 och 4.10. Punkterna 4.3, 4.5, 4.6 och 4.7 avstyrks. Mot punkt 4.2 har juristen ingen erinran.
 
-Ärendet har återremitterats till handläggaren genom statistikerns yttrande (TM 2026/1210-4). Juristen återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i tjänsteskrivelsen i version 2. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (TM 2026/1210-3) bör redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
+Ärendet har återremitterats till handläggaren genom statistikerns yttrande (TM 2026/1210-4). Juristen återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i den reviderade tjänsteskrivelsen. Ändringar av uppgifter som har godkänts av den tillförordnade generaltjuvdirektören (TM 2026/1210-3) bör redovisas i föredragningspromemorian som uppgifter som ännu inte har godkänts.
 
 Prövningen har gjorts paragraf för paragraf mot förordningen (TJUVFS 2026:404) med instruktion för Tjuvmyndigheten, som träder i kraft den 1 januari 2027, samt mot sidorna Om myndigheten och Arbeta som tjuv, blankettförteckningen, blanketterna TMV 101, 106, 301, 302, 704 och 803, e-tjänsten för stöldgodsdeklaration, nyheterna och Myndighetens skrivregler. Även uppgifter som har godkänts har prövats.
 

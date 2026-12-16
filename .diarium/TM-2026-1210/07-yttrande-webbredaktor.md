@@ -2,7 +2,7 @@
 
 Dnr TM 2026/1210-7
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1210-2)
+Avser: Tjänsteskrivelse (TM 2026/1210-2)
 Ärendemening: Myndighetens miljöarbete och uppdrag att främja stöld av fossilfria färdmedel
 
 ## Prövningens omfattning
@@ -91,7 +91,7 @@ Webbredaktören tillstyrker förslaget med ändringar.
 
 Avsnittet placeras på `om-myndigheten.html` som `<h2 id="miljoarbete">Miljöarbete</h2>`, omedelbart före Tjuvombudsmannen och, om TM 2026/1211 bifalls, efter Funktionsrätt i tillgreppsverksamheten. Ändringen omfattar `om-myndigheten.html`, `assets/site.js` (SERVICES, BLANKETT_RUTOR, NEWS och tabelltexten i `renderTimes`) och `assets/teckensprak-data.js`, samt `arbeta-som-tjuv.html` om motstridigheten enligt iakttagelse 22 undanröjs i detta ärende. Posterna för TMV 304 och pressmeddelandet förs in i samma ändring som de länkar som hänvisar till dem. Hänvisningar till blanketter ges formen "blankett TMV nnn" med länk till `tjanst.html?id=nnn`, och hänvisningar till instruktionen länkas till `myndighetsinstruktion.html#pN`. Av ändringsförslagen under punkt 4 i tjänsteskrivelsen tillstyrks punkterna 4.2, 4.4, 4.8 och 4.10 från webbplatsens synpunkt.
 
-Ärendet har återremitterats genom statistikerns yttrande (TM 2026/1210-4). Webbredaktören återremitterar inte särskilt, utan förutsätter att iakttagelserna 2, 8, 13, 18, 19, 21 och 22 beaktas i tjänsteskrivelsen i version 2.
+Ärendet har återremitterats genom statistikerns yttrande (TM 2026/1210-4). Webbredaktören återremitterar inte särskilt, utan förutsätter att iakttagelserna 2, 8, 13, 18, 19, 21 och 22 beaktas i den reviderade tjänsteskrivelsen.
 
 Forsberg
 Webbredaktör

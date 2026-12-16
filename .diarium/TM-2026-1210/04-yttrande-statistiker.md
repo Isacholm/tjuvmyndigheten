@@ -2,7 +2,7 @@
 
 Dnr: TM 2026/1210
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1210-2)
+Avser: Tjänsteskrivelse (TM 2026/1210-2)
 
 ## Beslut
 

@@ -1,6 +1,6 @@
-# TM 2026/1210-2 Tjänsteskrivelse, version 1
+# TM 2026/1210-2 Tjänsteskrivelse
 
-Versionen återger granskningsutkastet i dess lydelse den 16 december 2026. Ändringar som har föreslagits i utkastet men ännu inte godtagits redovisas sist.
+Tjänsteskrivelsen återger granskningsutkastet i dess lydelse den 16 december 2026. Ändringar som har föreslagits i utkastet men ännu inte godtagits redovisas sist.
 
 ## 1. Om myndigheten: ny rubrik Miljöarbete
 

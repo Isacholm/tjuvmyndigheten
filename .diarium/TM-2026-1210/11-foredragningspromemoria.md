@@ -2,18 +2,18 @@
 
 Dnr: TM 2026/1210-11
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 2 (TM 2026/1210-10)
+Avser: Reviderad tjänsteskrivelse (TM 2026/1210-10)
 Ärendemening: Myndighetens miljöarbete och uppdrag att främja stöld av fossilfria färdmedel
 
 ## Kvarstående invändningar
 
-1. **Länktexter till blanketter (tillgänglighetssamordnaren, aktbilaga 8, iakttagelse 11).** Tillgänglighetssamordnaren har förutsatt att länktexterna omfattar såväl blankettnummer som benämning (WCAG 2.4.4). Version 2 ger länktexterna formen "blankett TMV nnn" enligt skrivreglerna punkt 14 och anger att avvikelsen kvarstår som invändning. Handläggarens skäl, att benämningen står omedelbart efter länken, gäller blankett TMV 304. För blankett TMV 106 under Bullerföreskrifter framgår inte av sammanhanget att blanketten avser nattligt verksamhetstillstånd. Invändningen avser en avvägning mellan skrivreglerna och tillgänglighetskraven och återkommer i TM 2026/1211.
+1. **Länktexter till blanketter (tillgänglighetssamordnaren, aktbilaga 8, iakttagelse 11).** Tillgänglighetssamordnaren har förutsatt att länktexterna omfattar såväl blankettnummer som benämning (WCAG 2.4.4). Den reviderade tjänsteskrivelsen ger länktexterna formen "blankett TMV nnn" enligt skrivreglerna punkt 14 och anger att avvikelsen kvarstår som invändning. Handläggarens skäl, att benämningen står omedelbart efter länken, gäller blankett TMV 304. För blankett TMV 106 under Bullerföreskrifter framgår inte av sammanhanget att blanketten avser nattligt verksamhetstillstånd. Invändningen avser en avvägning mellan skrivreglerna och tillgänglighetskraven och återkommer i TM 2026/1211.
 
-2. **Motstridighet med löptexten för blankett TMV 301 (webbredaktören, aktbilaga 7, iakttagelse 23).** Den nya raden i miljömålstabellen anger att e-tjänsten för stöldgodsdeklaration är tillfälligt stängd. Löptexten för blankett TMV 301 anger att deklarationen kan ges in digitalt. Version 2 hänvisar frågan till ett eget ärende. Genomförs förslaget innan det ärendet har avgjorts kommer webbplatsen att innehålla två oförenliga uppgifter om samma förhållande (skrivreglerna punkt 5).
+2. **Motstridighet med löptexten för blankett TMV 301 (webbredaktören, aktbilaga 7, iakttagelse 23).** Den nya raden i miljömålstabellen anger att e-tjänsten för stöldgodsdeklaration är tillfälligt stängd. Löptexten för blankett TMV 301 anger att deklarationen kan ges in digitalt. Den reviderade tjänsteskrivelsen hänvisar frågan till ett eget ärende. Genomförs förslaget innan det ärendet har avgjorts kommer webbplatsen att innehålla två oförenliga uppgifter om samma förhållande (skrivreglerna punkt 5).
 
 3. **Grenens innehåll (webbredaktören, aktbilaga 7, iakttagelse 26).** Grenen `arende/TM-2026-1210` innehåller ändringar i `.diarium/diarium.md` och handlingar i TM 2026/1201. Enligt 6 § arbetsordningen ändras diariet inte i ärendets gren. Frågan har överlämnats till registratorn och kommunikatören och har inte åtgärdats i akten. Bifalls begäran om sammanslagning i grenens nuvarande skick förs även dessa ändringar in.
 
-4. **Statistikerns avstyrkande.** Ärendet återremitterades genom statistikerns yttrande (aktbilaga 4). Version 2 uppfyller samtliga villkor som statistikern har ställt, se avsnittet Kontroll av version 2. Statistikern har inte yttrat sig över version 2, och avstyrkandet har inte återkallats. Detsamma gäller övriga granskares ställningstaganden. Arbetsordningen föreskriver ingen förnyad granskning före föredragningen; granskarna kontrollerar ändringarna på nytt enligt 4 § 9 arbetsordningen.
+4. **Statistikerns avstyrkande.** Ärendet återremitterades genom statistikerns yttrande (aktbilaga 4). Den reviderade tjänsteskrivelsen uppfyller samtliga villkor som statistikern har ställt, se avsnittet Kontroll av den reviderade tjänsteskrivelsen. Statistikern har inte yttrat sig över en reviderad tjänsteskrivelse, och avstyrkandet har inte återkallats. Detsamma gäller övriga granskares ställningstaganden. Arbetsordningen föreskriver ingen förnyad granskning före föredragningen; granskarna kontrollerar ändringarna på nytt enligt 4 § 9 arbetsordningen.
 
 Ärendet har återremitterats en gång. Kvarstående invändningar redovisas här i enlighet med uppdraget att redovisa kvarstående invändningar överst, och inte på grund av att antalet återremisser enligt 4 § 5 arbetsordningen har uttömts.
 
@@ -23,11 +23,11 @@ Avser: Tjänsteskrivelse, version 2 (TM 2026/1210-10)
 
 ## Beredning
 
-Förslaget har beretts i granskningsutkast sedan den 6 december 2026. Version 1 (aktbilaga 2) återger utkastets lydelse den 16 december 2026. Den tillförordnade generaltjuvdirektörens synpunkter har förts in i akten (aktbilaga 3).
+Förslaget har beretts i granskningsutkast sedan den 6 december 2026. Tjänsteskrivelsen (aktbilaga 2) återger utkastets lydelse den 16 december 2026. Den tillförordnade generaltjuvdirektörens synpunkter har förts in i akten (aktbilaga 3).
 
-Statistikern avstyrkte och återremitterade ärendet (aktbilaga 4). Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren tillstyrkte med ändringar (aktbilagorna 5–8). Registratorn har upprättat återremiss med sammanställning av granskarnas villkor (aktbilaga 9). Handläggaren har upprättat version 2 (aktbilaga 10), som inleds med en förteckning över tolv ändringar och redovisar hur varje yttrande har beaktats.
+Statistikern avstyrkte och återremitterade ärendet (aktbilaga 4). Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren tillstyrkte med ändringar (aktbilagorna 5–8). Registratorn har upprättat återremiss med sammanställning av granskarnas villkor (aktbilaga 9). Handläggaren har upprättat en reviderad tjänsteskrivelse (aktbilaga 10), som inleds med en förteckning över tolv ändringar och redovisar hur varje yttrande har beaktats.
 
-## Kontroll av version 2 mot granskarnas villkor
+## Kontroll av den reviderade tjänsteskrivelsen mot granskarnas villkor
 
 Kontrollen avser de villkor som har sammanställts i återremissen (aktbilaga 9).
 
@@ -65,7 +65,7 @@ Av 27 villkor är 26 uppfyllda och ett inte uppfyllt.
 
 ### Iakttagelser vid genomläsningen
 
-1. Enligt aktbilaga 3 har råden godkänts (Godkänt punkt 7), medan "rådens nuvarande lydelse" inte har godkänts (Ej godkänt punkt 1). Version 2 redovisar endast inledningen till råden som ej godkänd i denna del. De delar av råden som inte har ändrats ("Ficklampa bör användas ...", "Dörrar och fönster bör stängas ..." och rådet om tätning) omfattas därmed av Ej godkänt punkt 1 och redovisas nedan som punkt 17.
+1. Enligt aktbilaga 3 har råden godkänts (Godkänt punkt 7), medan "rådens nuvarande lydelse" inte har godkänts (Ej godkänt punkt 1). Den reviderade tjänsteskrivelsen redovisar endast inledningen till råden som ej godkänd i denna del. De delar av råden som inte har ändrats ("Ficklampa bör användas ...", "Dörrar och fönster bör stängas ..." och rådet om tätning) omfattas därmed av Ej godkänt punkt 1 och redovisas nedan som punkt 17.
 2. Blankett TMV 304:s kategori, handläggningstid (7–9 månader) och löptext utöver schablonbeloppet och taket omnämns inte i aktbilaga 3. Uppgifterna redovisas nedan som ej godkända.
 3. Kolumnen Målsättning ges klassen `num`, som ställer innehållet till höger utan radbrytning. Raden om digital ingivning anger målsättningen i ord ("E-tjänst tillhandahålls"). Uppställningen bör ingå i granskarnas förnyade kontroll enligt 4 § 9 arbetsordningen.
 4. Länken "Läs pressmeddelandet" och pressmeddelandets ankare förutsätter att datumet fastställs. Utgår pressmeddelandet utgår även länken.
@@ -109,7 +109,7 @@ Ingen av följande uppgifter har godkänts av den tillförordnade generaltjuvdir
 
 ### C. Kvarstående invändningar
 
-28. Länktexternas utformning: formen "blankett TMV nnn" enligt version 2, eller länktext som omfattar även blankettens benämning enligt tillgänglighetssamordnaren (kvarstående invändning 1).
+28. Länktexternas utformning: formen "blankett TMV nnn" enligt den reviderade tjänsteskrivelsen, eller länktext som omfattar även blankettens benämning enligt tillgänglighetssamordnaren (kvarstående invändning 1).
 29. Löptexten för blankett TMV 301: följdändring i detta ärende, eller eget ärende med godtagande av att motstridigheten består till dess (kvarstående invändning 2).
 
 ## Frågor som föreslås bli egna ärenden
@@ -120,7 +120,7 @@ Ingen av följande uppgifter har godkänts av den tillförordnade generaltjuvdir
 4. Tilltal med "du" och "dig" på blankettsidorna (webbredaktören, iakttagelse 25). Frågan har väckts även i TM 2026/1211 och föreslås beredas i ett gemensamt ärende.
 5. Tecken som inte återges i läget Lyssna, bland annat paragraftecken och tankstreck (tillgänglighetssamordnaren, iakttagelserna 3 c och 4).
 6. Förhållandet mellan skrivreglerna punkt 14 och WCAG 2.4.4 i fråga om länktexter till blanketter. Frågan har väckts även i TM 2026/1211.
-7. Förnyad granskning av tjänsteskrivelse i version 2 eller senare. Arbetsordningen anger inte om granskarna ska yttra sig över en ny version före föredragningen. Frågan gäller även TM 2026/1211.
+7. Förnyad granskning av reviderad tjänsteskrivelse. Arbetsordningen anger inte om granskarna ska yttra sig över en reviderad tjänsteskrivelse före föredragningen. Frågan gäller även TM 2026/1211.
 
 Grenens innehåll (kvarstående invändning 3) handläggs av registratorn och kommunikatören och föreslås inte bli ett eget ärende.
 
@@ -132,10 +132,10 @@ Grenens innehåll (kvarstående invändning 3) handläggs av registratorn och ko
 | Antal yttranden | 5 (1 avstyrkande, 4 tillstyrkanden med ändringar) |
 | Antal iakttagelser i yttrandena | 117 (statistikern 19, juristen 29, språkgranskaren 24, webbredaktören 26, tillgänglighetssamordnaren 19) |
 | Återremisser | 1 |
-| Villkor i återremissen | 27, varav 26 uppfyllda i version 2 |
+| Villkor i återremissen | 27, varav 26 uppfyllda i den reviderade tjänsteskrivelsen |
 | Synpunkter från den tillförordnade generaltjuvdirektören | 19 (8 godkända, 2 avslagna, 3 allmänna, 6 ej godkända) |
-| Ändringsförslag i version 1 | 10, varav 5 helt och 1 delvis inarbetade |
-| Ändringar i version 2 enligt förteckningen | 12 |
+| Ändringsförslag i den ursprungliga tjänsteskrivelsen | 10, varav 5 helt och 1 delvis inarbetade |
+| Ändringar i den reviderade tjänsteskrivelsen enligt förteckningen | 12 |
 | Kvarstående invändningar | 4 |
 | Uppgifter för ställningstagande | 29 |
 | Frågor som föreslås bli egna ärenden | 7 |
@@ -145,7 +145,7 @@ Grenens innehåll (kvarstående invändning 3) handläggs av registratorn och ko
 
 Den tillförordnade generaltjuvdirektören föreslås
 
-1. besluta i enlighet med tjänsteskrivelsen i version 2 (aktbilaga 10) och därvid godkänna punkterna 1–27 under Uppgifter för ställningstagande,
+1. besluta i enlighet med den reviderade tjänsteskrivelsen (aktbilaga 10) och därvid godkänna punkterna 1–27 under Uppgifter för ställningstagande,
 2. fastställa pressmeddelandets datum enligt punkt 20,
 3. ta ställning till punkterna 28 och 29,
 4. uppdra åt registratorn att diarieföra frågorna under Frågor som föreslås bli egna ärenden som egna ärenden,
