@@ -2,7 +2,7 @@
 
 Dnr TM 2026/1211-5
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1211-2)
+Avser: Tjänsteskrivelse (TM 2026/1211-2)
 Ärendemening: Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation
 
 ## Prövningens omfattning

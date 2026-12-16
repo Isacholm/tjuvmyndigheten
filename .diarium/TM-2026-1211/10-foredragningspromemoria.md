@@ -2,18 +2,18 @@
 
 Dnr: TM 2026/1211-10
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 2 (TM 2026/1211-9)
+Avser: Reviderad tjänsteskrivelse (TM 2026/1211-9)
 Ärendemening: Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation
 
 ## Kvarstående invändningar
 
-1. **Förhållandet till lottningen har inte prövats av granskarna.** Ärendet återremitterades genom webbredaktörens yttrande (aktbilaga 6), främst på grund av att anpassning avseende val av tilldelat tillgreppsobjekt motsade uppgifterna om att samtlig tilldelning sker genom lottning. Version 2 anger i stället att anpassningen avser urvalet av tillgreppsobjekt vid lottning, så att lottningen sker bland objekt som uppfyller myndighetens krav på tillgänglighet. Lydelsen är förenlig med uppgiften att samtlig tilldelning sker genom lottning. Lösningen skiljer sig dock från den som webbredaktören anvisade (anpassning av ett objekt som redan har tilldelats genom lottning), och juristens bedömning av förenligheten med 4 § TJUVFS 2026:404 (aktbilaga 4, iakttagelse 1) avsåg val av tilldelat tillgreppsobjekt och inte ett begränsat urval vid lottning. Varken webbredaktören eller juristen har yttrat sig över version 2, och webbredaktörens avstyrkande har inte återkallats. Förhållandet till åtgärden att minst vart femte inbrottstillstånd från och med 2027 ska avse ett hushåll i den lägsta inkomstgruppen har inte berörts.
+1. **Förhållandet till lottningen har inte prövats av granskarna.** Ärendet återremitterades genom webbredaktörens yttrande (aktbilaga 6), främst på grund av att anpassning avseende val av tilldelat tillgreppsobjekt motsade uppgifterna om att samtlig tilldelning sker genom lottning. Den reviderade tjänsteskrivelsen anger i stället att anpassningen avser urvalet av tillgreppsobjekt vid lottning, så att lottningen sker bland objekt som uppfyller myndighetens krav på tillgänglighet. Lydelsen är förenlig med uppgiften att samtlig tilldelning sker genom lottning. Lösningen skiljer sig dock från den som webbredaktören anvisade (anpassning av ett objekt som redan har tilldelats genom lottning), och juristens bedömning av förenligheten med 4 § TJUVFS 2026:404 (aktbilaga 4, iakttagelse 1) avsåg val av tilldelat tillgreppsobjekt och inte ett begränsat urval vid lottning. Varken webbredaktören eller juristen har yttrat sig över en reviderad tjänsteskrivelse, och webbredaktörens avstyrkande har inte återkallats. Förhållandet till åtgärden att minst vart femte inbrottstillstånd från och med 2027 ska avse ett hushåll i den lägsta inkomstgruppen har inte berörts.
 
-2. **Länktexter till blanketter (tillgänglighetssamordnaren, aktbilaga 7, iakttagelse 7).** Tillgänglighetssamordnaren har förutsatt att länktexterna omfattar såväl blankettnummer som benämning (WCAG 2.4.4). Version 2 ger länktexterna formen "blankett TMV nnn" enligt skrivreglerna punkt 14. Invändningen är densamma som i TM 2026/1210.
+2. **Länktexter till blanketter (tillgänglighetssamordnaren, aktbilaga 7, iakttagelse 7).** Tillgänglighetssamordnaren har förutsatt att länktexterna omfattar såväl blankettnummer som benämning (WCAG 2.4.4). Den reviderade tjänsteskrivelsen ger länktexterna formen "blankett TMV nnn" enligt skrivreglerna punkt 14. Invändningen är densamma som i TM 2026/1210.
 
-3. **Hänvisningar till blanketterna TMV 803 och TMV 910 (webbredaktören, aktbilaga 6, iakttagelserna 11 och 15).** Webbredaktören har tillstyrkt hänvisningar till blankett TMV 803 vid tillgreppskalendern och till blankett TMV 910. Version 2 har inte tagit in dem, med hänvisning till att ändringsförslagen 4.2 och 4.4 "inte har godkänts". Enligt aktbilaga 3 har ändringsförslagen förts upp som ej godkända och inte som avslagna. I TM 2026/1210 har ändringsförslag i samma ställning arbetats in. Avsnittet Skälig anpassning och blankett TMV 110 omnämner tillgreppskalendern utan hänvisning till blankett (skrivreglerna punkt 14).
+3. **Hänvisningar till blanketterna TMV 803 och TMV 910 (webbredaktören, aktbilaga 6, iakttagelserna 11 och 15).** Webbredaktören har tillstyrkt hänvisningar till blankett TMV 803 vid tillgreppskalendern och till blankett TMV 910. Den reviderade tjänsteskrivelsen har inte tagit in dem, med hänvisning till att ändringsförslagen 4.2 och 4.4 "inte har godkänts". Enligt aktbilaga 3 har ändringsförslagen förts upp som ej godkända och inte som avslagna. I TM 2026/1210 har ändringsförslag i samma ställning arbetats in. Avsnittet Skälig anpassning och blankett TMV 110 omnämner tillgreppskalendern utan hänvisning till blankett (skrivreglerna punkt 14).
 
-4. **Förteckningens innehåll (juristen, aktbilaga 4, iakttagelse 13).** Juristen har förordat att det anges att förteckningen avser tillgreppsobjektens fysiska utformning och inte innehåller uppgifter om dem som bor eller verkar i objekten. Version 2 tar in den första delen men inte den andra, med hänvisning till att den bestulna sidan inte ska beröras (aktbilaga 3, Allmänna synpunkter punkt 2).
+4. **Förteckningens innehåll (juristen, aktbilaga 4, iakttagelse 13).** Juristen har förordat att det anges att förteckningen avser tillgreppsobjektens fysiska utformning och inte innehåller uppgifter om dem som bor eller verkar i objekten. Den reviderade tjänsteskrivelsen tar in den första delen men inte den andra, med hänvisning till att den bestulna sidan inte ska beröras (aktbilaga 3, Allmänna synpunkter punkt 2).
 
 5. **Grenens innehåll (webbredaktören, aktbilaga 6, iakttagelse 23).** Grenen `arende/TM-2026-1211` innehåller ändringar i `.diarium/diarium.md` och handlingar i TM 2026/1201. Enligt 6 § arbetsordningen ändras diariet inte i ärendets gren. Frågan har överlämnats till registratorn och kommunikatören och har inte åtgärdats i akten.
 
@@ -25,11 +25,11 @@ Avser: Tjänsteskrivelse, version 2 (TM 2026/1211-9)
 
 ## Beredning
 
-Förslaget har beretts i granskningsutkast sedan den 6 december 2026. Version 1 (aktbilaga 2) återger utkastets lydelse den 16 december 2026. Den tillförordnade generaltjuvdirektörens synpunkter har förts in i akten (aktbilaga 3).
+Förslaget har beretts i granskningsutkast sedan den 6 december 2026. Tjänsteskrivelsen (aktbilaga 2) återger utkastets lydelse den 16 december 2026. Den tillförordnade generaltjuvdirektörens synpunkter har förts in i akten (aktbilaga 3).
 
-Juristen, språkgranskaren och tillgänglighetssamordnaren tillstyrkte med ändringar (aktbilagorna 4, 5 och 7). Webbredaktören avstyrkte och återremitterade ärendet (aktbilaga 6). Registratorn har upprättat återremiss med sammanställning av granskarnas villkor (aktbilaga 8). Handläggaren har upprättat version 2 (aktbilaga 9), som inleds med en förteckning över tolv ändringar och redovisar hur varje yttrande har beaktats.
+Juristen, språkgranskaren och tillgänglighetssamordnaren tillstyrkte med ändringar (aktbilagorna 4, 5 och 7). Webbredaktören avstyrkte och återremitterade ärendet (aktbilaga 6). Registratorn har upprättat återremiss med sammanställning av granskarnas villkor (aktbilaga 8). Handläggaren har upprättat en reviderad tjänsteskrivelse (aktbilaga 9), som inleds med en förteckning över tolv ändringar och redovisar hur varje yttrande har beaktats.
 
-## Kontroll av version 2 mot granskarnas villkor
+## Kontroll av den reviderade tjänsteskrivelsen mot granskarnas villkor
 
 Kontrollen avser de villkor som har sammanställts i återremissen (aktbilaga 8).
 
@@ -66,7 +66,7 @@ Av 25 villkor är 23 uppfyllda, ett delvis uppfyllt och ett inte uppfyllt.
 ### Iakttagelser vid genomläsningen
 
 1. Inledningens första stycke avslutas med "Uppdraget har lämnats i den mån det har kunnat utrönas." Stycket omnämner i övrigt inget uppdrag, och det framgår inte för läsaren vilket uppdrag som avses.
-2. Version 2 anger att ändringsförslagen under punkt 4 i version 1 "inte har tagits in och kräver därmed inte godkännande" (avsnitt 5). Aktbilaga 3 skiljer inte ut några avslagna uppgifter i detta ärende; ändringsförslagen har förts upp som ej godkända. Ställningstagandet ankommer på den tillförordnade generaltjuvdirektören och redovisas nedan som punkt 11.
+2. Den reviderade tjänsteskrivelsen anger att ändringsförslagen under punkt 4 i den ursprungliga tjänsteskrivelsen "inte har tagits in och kräver därmed inte godkännande" (avsnitt 5). Aktbilaga 3 skiljer inte ut några avslagna uppgifter i detta ärende; ändringsförslagen har förts upp som ej godkända. Ställningstagandet ankommer på den tillförordnade generaltjuvdirektören och redovisas nedan som punkt 11.
 3. Tillgänglighetssamordnaren utgick vid sin prövning från att blanketterna inte förs in i BLANKETT_RUTOR (aktbilaga 7, iakttagelse 4). De föreslagna posterna, bland dem kryssrutorna för TMV 110 med svarsalternativet "Tidpunkt och urval" i likhet med blankett TMV 101, bör ingå i tillgänglighetssamordnarens förnyade kontroll enligt 4 § 9 arbetsordningen.
 
 ## Uppgifter för ställningstagande
@@ -88,18 +88,18 @@ Ingen av följande uppgifter har godkänts av den tillförordnade generaltjuvdir
 8. Handläggningstiden 22 månader för blankett TMV 110 (Ej godkänt punkt 3).
 9. Handläggningstiden 16 månader för blankett TMV 807 (Ej godkänt punkt 4).
 10. Ändringen av tabelltexten "Uppdaterad 1 oktober 2026" på sidan Handläggningstider till dagen för ändringen.
-11. Ändringsförslagen 4.1–4.4 i version 1, som inte har arbetats in (Ej godkänt punkt 5): om förslagen ska avslås, eller om hänvisningarna till blankett TMV 803 (4.2) och blankett TMV 910 (4.4), som webbredaktören har tillstyrkt, ska arbetas in (kvarstående invändning 3). Juristen har funnit hänvisningen till 4 § (4.3) inte nödvändig.
+11. Ändringsförslagen 4.1–4.4 i den ursprungliga tjänsteskrivelsen, som inte har arbetats in (Ej godkänt punkt 5): om förslagen ska avslås, eller om hänvisningarna till blankett TMV 803 (4.2) och blankett TMV 910 (4.4), som webbredaktören har tillstyrkt, ska arbetas in (kvarstående invändning 3). Juristen har funnit hänvisningen till 4 § (4.3) inte nödvändig.
 
 ### C. Kvarstående invändningar
 
-12. Länktexternas utformning: formen "blankett TMV nnn" enligt version 2, eller länktext som omfattar även blankettens benämning enligt tillgänglighetssamordnaren (kvarstående invändning 2). Ställningstagandet bör vara detsamma som i TM 2026/1210.
+12. Länktexternas utformning: formen "blankett TMV nnn" enligt den reviderade tjänsteskrivelsen, eller länktext som omfattar även blankettens benämning enligt tillgänglighetssamordnaren (kvarstående invändning 2). Ställningstagandet bör vara detsamma som i TM 2026/1210.
 
 ## Frågor som föreslås bli egna ärenden
 
 1. Tillägg till skrivreglerna punkt 16 om att den bestulna sidan inte berörs i frågor som rör verksamhetsutövares utsatthet (språkgranskaren, iakttagelse 17).
 2. Tilltal med "du" och "dig" på blankettsidorna (webbredaktören, iakttagelse 22). Frågan har väckts även i TM 2026/1210 och föreslås beredas i ett gemensamt ärende.
 3. Förhållandet mellan skrivreglerna punkt 14 och WCAG 2.4.4 i fråga om länktexter till blanketter. Frågan har väckts även i TM 2026/1210.
-4. Förnyad granskning av tjänsteskrivelse i version 2 eller senare. Arbetsordningen anger inte om granskarna ska yttra sig över en ny version före föredragningen. Frågan gäller även TM 2026/1210.
+4. Förnyad granskning av reviderad tjänsteskrivelse. Arbetsordningen anger inte om granskarna ska yttra sig över en reviderad tjänsteskrivelse före föredragningen. Frågan gäller även TM 2026/1210.
 
 Grenens innehåll (kvarstående invändning 5) handläggs av registratorn och kommunikatören och föreslås inte bli ett eget ärende.
 
@@ -111,10 +111,10 @@ Grenens innehåll (kvarstående invändning 5) handläggs av registratorn och ko
 | Antal yttranden | 4 (1 avstyrkande, 3 tillstyrkanden med ändringar) |
 | Antal iakttagelser i yttrandena | 77 (juristen 18, språkgranskaren 17, webbredaktören 23, tillgänglighetssamordnaren 19) |
 | Återremisser | 1 |
-| Villkor i återremissen | 25, varav 23 uppfyllda och 1 delvis uppfyllt i version 2 |
+| Villkor i återremissen | 25, varav 23 uppfyllda och 1 delvis uppfyllt i den reviderade tjänsteskrivelsen |
 | Synpunkter från den tillförordnade generaltjuvdirektören | 10 (3 godkända, 2 allmänna, 5 ej godkända) |
-| Ändringsförslag i version 1 | 4, varav inget inarbetat |
-| Ändringar i version 2 enligt förteckningen | 12 |
+| Ändringsförslag i den ursprungliga tjänsteskrivelsen | 4, varav inget inarbetat |
+| Ändringar i den reviderade tjänsteskrivelsen enligt förteckningen | 12 |
 | Kvarstående invändningar | 5 |
 | Uppgifter för ställningstagande | 12 |
 | Frågor som föreslås bli egna ärenden | 4 |
@@ -124,7 +124,7 @@ Grenens innehåll (kvarstående invändning 5) handläggs av registratorn och ko
 
 Den tillförordnade generaltjuvdirektören föreslås
 
-1. besluta i enlighet med tjänsteskrivelsen i version 2 (aktbilaga 9) och därvid godkänna punkterna 1–10 under Uppgifter för ställningstagande,
+1. besluta i enlighet med den reviderade tjänsteskrivelsen (aktbilaga 9) och därvid godkänna punkterna 1–10 under Uppgifter för ställningstagande,
 2. ta ställning till punkterna 11 och 12,
 3. anteckna att juristen och webbredaktören vid den förnyade kontrollen enligt 4 § 9 arbetsordningen särskilt prövar urvalet av tillgreppsobjekt vid lottning (kvarstående invändning 1),
 4. uppdra åt registratorn att diarieföra frågorna under Frågor som föreslås bli egna ärenden som egna ärenden, och

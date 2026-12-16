@@ -2,7 +2,7 @@
 
 Dnr TM 2026/1211-6
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1211-2)
+Avser: Tjänsteskrivelse (TM 2026/1211-2)
 Ärendemening: Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation
 
 ## Prövningens omfattning
@@ -79,7 +79,7 @@ Webbredaktören avstyrker förslaget i dess nuvarande lydelse och återremittera
 
 Stycket Skälig anpassning motsäger de uppgifter om lottning som myndigheten har offentliggjort på sidan Om myndigheten, på sidan Vanliga frågor och i nyheten den 17 oktober 2026 (iakttagelse 7). Avsnittet Terminologi motsäger blankettmallen och den befintliga rubriken Normkritisk översyn av blanketter (iakttagelse 8). Posterna för TMV 110 och TMV 807 kan inte föras in i SERVICES förrän handläggningstiderna har godkänts (iakttagelse 17).
 
-I tjänsteskrivelsen i version 2 bör avsnittet placeras på `om-myndigheten.html` som `<h2 id="funktionsratt">Funktionsrätt i tillgreppsverksamheten</h2>`, omedelbart efter Jämställdhet och jämlikhet och före Tjuvombudsmannen, utan hänvisning till rubriken i TM 2026/1210. Ändringen omfattar `om-myndigheten.html`, `assets/site.js` (SERVICES och tabelltexten i `renderTimes`) och `assets/teckensprak-data.js`. Hänvisningar till blanketter ges formen "blankett TMV nnn" med länk till `tjanst.html?id=nnn`, och hänvisningar till instruktionen länkas till `myndighetsinstruktion.html#pN`. Av ändringsförslagen under punkt 4 i tjänsteskrivelsen tillstyrks punkterna 4.2 och 4.4 från webbplatsens synpunkt. Om iakttagelse 7 kvarstår bör den redovisas överst i föredragningspromemorian.
+I den reviderade tjänsteskrivelsen bör avsnittet placeras på `om-myndigheten.html` som `<h2 id="funktionsratt">Funktionsrätt i tillgreppsverksamheten</h2>`, omedelbart efter Jämställdhet och jämlikhet och före Tjuvombudsmannen, utan hänvisning till rubriken i TM 2026/1210. Ändringen omfattar `om-myndigheten.html`, `assets/site.js` (SERVICES och tabelltexten i `renderTimes`) och `assets/teckensprak-data.js`. Hänvisningar till blanketter ges formen "blankett TMV nnn" med länk till `tjanst.html?id=nnn`, och hänvisningar till instruktionen länkas till `myndighetsinstruktion.html#pN`. Av ändringsförslagen under punkt 4 i tjänsteskrivelsen tillstyrks punkterna 4.2 och 4.4 från webbplatsens synpunkt. Om iakttagelse 7 kvarstår bör den redovisas överst i föredragningspromemorian.
 
 Forsberg
 Webbredaktör

@@ -2,7 +2,7 @@
 
 Dnr TM 2026/1211-7
 Datum: 2026-12-16
-Avser: Tjänsteskrivelse, version 1 (TM 2026/1211-2)
+Avser: Tjänsteskrivelse (TM 2026/1211-2)
 Ärendemening: Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation
 
 ## Prövningens omfattning
@@ -77,7 +77,7 @@ Tillgänglighetssamordnaren tillstyrker förslaget med ändringar.
 
 Förslaget fungerar i lägena Lättläst, Lyssna och Teckenspråk utan kodändring, och ordet funktionsvariation används i enlighet med skrivreglerna punkt 10. Före beslut bör ändringarna enligt iakttagelserna 5, 7 och 14 göras och avsnittet Terminologi utgå (iakttagelserna 11 och 13). Ändringarna avser text som inte har godkänts av den tillförordnade generaltjuvdirektören (TM 2026/1211-3, Ej godkänt punkterna 1 och 3).
 
-Tillgänglighetssamordnaren återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i tjänsteskrivelsen i version 2. Efter att ändringarna har lagts in på webbplatsen i ärendets gren ska `node tools/teckensprak.mjs` köras, varefter tillgänglighetssamordnaren kontrollerar ändringarna på nytt (arbetsordningen 4 § 9).
+Tillgänglighetssamordnaren återremitterar inte särskilt, utan förutsätter att ändringarna beaktas i den reviderade tjänsteskrivelsen. Efter att ändringarna har lagts in på webbplatsen i ärendets gren ska `node tools/teckensprak.mjs` köras, varefter tillgänglighetssamordnaren kontrollerar ändringarna på nytt (arbetsordningen 4 § 9).
 
 Sjöberg
 Tillgänglighetssamordnare

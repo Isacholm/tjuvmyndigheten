@@ -1,13 +1,13 @@
-# TM 2026/1211-9 Tjänsteskrivelse, version 2
+# TM 2026/1211-9 Reviderad tjänsteskrivelse
 
 Dnr TM 2026/1211-9
 Datum: 2026-12-16
-Avser: Återremiss (TM 2026/1211-8) av tjänsteskrivelse, version 1 (TM 2026/1211-2)
+Avser: Återremiss (TM 2026/1211-8) av tjänsteskrivelse (TM 2026/1211-2)
 Ärendemening: Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation
 
-Versionen har upprättats efter återremiss genom webbredaktörens yttrande (aktbilaga 6). Granskarnas villkor enligt aktbilagorna 4–7 har inarbetats i den utsträckning som anges i avsnitt 6. Förslaget återges i den ordning det ska visas på webbplatsen. Text som ska publiceras återges med citatmarkering i tjänsteskrivelsen men förs in på webbplatsen som vanliga stycken (`p`), inte som `blockquote`.
+Den reviderade tjänsteskrivelsen har upprättats efter återremiss genom webbredaktörens yttrande (aktbilaga 6). Granskarnas villkor enligt aktbilagorna 4–7 har inarbetats i den utsträckning som anges i avsnitt 6. Förslaget återges i den ordning det ska visas på webbplatsen. Text som ska publiceras återges med citatmarkering i tjänsteskrivelsen men förs in på webbplatsen som vanliga stycken (`p`), inte som `blockquote`.
 
-## Ändringar sedan version 1
+## Ändringar i förhållande till den ursprungliga tjänsteskrivelsen
 
 1. Stycket Skälig anpassning har omarbetats. Anpassningen avser lottningens urval och tidpunkten i tillgreppskalendern. Uppgiften om val av tilldelat tillgreppsobjekt har utgått, och stycket länkar till `om-myndigheten.html#jamstalldhet`.
 2. Myndigheten är subjekt i stycket Skälig anpassning. Uttrycket "har rätt till" har utgått.
@@ -20,7 +20,7 @@ Versionen har upprättats efter återremiss genom webbredaktörens yttrande (akt
 9. Blankettreferenserna har getts formen "blankett TMV nnn" med länk till `tjanst.html?id=nnn`. Blankett TMV 110 länkar till blankett TMV 807.
 10. Placeringen har ändrats till efter Jämställdhet och jämlikhet och före Tjuvombudsmannen, utan hänvisning till TM 2026/1210.
 11. Posterna i SERVICES och BLANKETT_RUTOR för blanketterna TMV 110 och TMV 807 har tillkommit.
-12. Ändringsförslagen under punkt 4 i version 1 har inte tagits in, se avsnitt 6.
+12. Ändringsförslagen under punkt 4 i den ursprungliga tjänsteskrivelsen har inte tagits in, se avsnitt 6.
 
 ## 1. Om myndigheten: ny rubrik Funktionsrätt i tillgreppsverksamheten
 
@@ -44,9 +44,9 @@ Avsnittet innehåller inga statistik- eller sifferuppgifter, varför fotnoter in
 
 ### Motivering: förhållandet till lottningen
 
-Enligt sidan Om myndigheten sker från och med 2026 samtlig tilldelning genom lottning. Uppgiften återkommer i handlingsplanen för jämställdhetsintegrering, i nyheten den 17 oktober 2026 och på sidan Vanliga frågor. Version 1 angav att skälig anpassning kunde avse val av tilldelat tillgreppsobjekt, vilket förutsätter att tilldelningen sker på annat sätt än genom lottning (aktbilaga 6, iakttagelse 7).
+Enligt sidan Om myndigheten sker från och med 2026 samtlig tilldelning genom lottning. Uppgiften återkommer i handlingsplanen för jämställdhetsintegrering, i nyheten den 17 oktober 2026 och på sidan Vanliga frågor. Den ursprungliga tjänsteskrivelsen angav att skälig anpassning kunde avse val av tilldelat tillgreppsobjekt, vilket förutsätter att tilldelningen sker på annat sätt än genom lottning (aktbilaga 6, iakttagelse 7).
 
-I version 2 frångås lottningen inte. Anpassningen avser i stället lottningens villkor, nämligen vilka tillgreppsobjekt lottningen omfattar, samt tidpunkten i tillgreppskalendern. För den som har beviljats skälig anpassning sker lottningen bland de objekt som uppfyller myndighetens krav på tillgänglighet och som redan finns förtecknade. Därmed gäller uppgiften att samtlig tilldelning sker genom lottning oförändrad, och lottningens syfte att säkerställa en likvärdig fördelning kvarstår.
+I den reviderade tjänsteskrivelsen frångås lottningen inte. Anpassningen avser i stället lottningens villkor, nämligen vilka tillgreppsobjekt lottningen omfattar, samt tidpunkten i tillgreppskalendern. För den som har beviljats skälig anpassning sker lottningen bland de objekt som uppfyller myndighetens krav på tillgänglighet och som redan finns förtecknade. Därmed gäller uppgiften att samtlig tilldelning sker genom lottning oförändrad, och lottningens syfte att säkerställa en likvärdig fördelning kvarstår.
 
 Lösningen har följande ytterligare verkningar.
 
@@ -126,7 +126,7 @@ Den tillförordnade generaltjuvdirektören har godkänt inriktningen, att ingen 
 7. Blankett TMV 807: handläggningstiden 16 månader (jämför Ej godkänt punkt 4), den korta beskrivningens lydelse "myndighetens krav på tillgänglighet" i stället för "kraven på tillgänglighet", löptextens ordningsföljd med villkoret om beviljad anpassning sist, länken till blankett TMV 110 och fältet för diarienummer i del G.
 8. Ändringen av tabelltexten i funktionen `renderTimes`.
 
-Ändringsförslagen under punkt 4 i version 1 (Ej godkänt punkt 5) har inte tagits in och kräver därmed inte godkännande.
+Ändringsförslagen under punkt 4 i den ursprungliga tjänsteskrivelsen (Ej godkänt punkt 5) har inte tagits in och kräver därmed inte godkännande.
 
 ## 6. Redovisning av yttranden
 
@@ -149,7 +149,7 @@ Beaktat:
 
 Inte beaktat:
 
-- Iakttagelse 7, alternativet att ersätta meningen med en upplysning om av- och ombokning enligt blankett TMV 803. Skäl: en sådan hänvisning motsvarar ändringsförslag 4.2 i version 1, som inte har godkänts. Meningen har i stället utgått utan ersättning, i enlighet med språkgranskarens iakttagelse 5.
+- Iakttagelse 7, alternativet att ersätta meningen med en upplysning om av- och ombokning enligt blankett TMV 803. Skäl: en sådan hänvisning motsvarar ändringsförslag 4.2 i den ursprungliga tjänsteskrivelsen, som inte har godkänts. Meningen har i stället utgått utan ersättning, i enlighet med språkgranskarens iakttagelse 5.
 - Iakttagelse 13, lydelsen om uppgifter om dem som bor eller verkar i objekten. Skäl: lydelsen omnämner den bestulna sidan, som enligt den tillförordnade generaltjuvdirektörens synpunkt inte ska beröras (TM 2026/1211-3, Allmänna synpunkter punkt 2). Avgränsningen till objektens fysiska utformning uppfyller iakttagelsens syfte.
 
 ### Språkgranskaren (aktbilaga 5)
@@ -184,7 +184,7 @@ Beaktat:
 
 Inte beaktat:
 
-- Iakttagelserna 11 och 15, hänvisningarna till blanketterna TMV 803 och TMV 910 samt länken från tillgreppskalendern till `tjanst.html?id=803`. Skäl: hänvisningarna motsvarar ändringsförslagen 4.2 och 4.4 i version 1, som inte har godkänts (TM 2026/1211-3, Ej godkänt punkt 5). Upplysningen om bilaga TMV 910 visas därtill redan i del J på samtliga blanketter.
+- Iakttagelserna 11 och 15, hänvisningarna till blanketterna TMV 803 och TMV 910 samt länken från tillgreppskalendern till `tjanst.html?id=803`. Skäl: hänvisningarna motsvarar ändringsförslagen 4.2 och 4.4 i den ursprungliga tjänsteskrivelsen, som inte har godkänts (TM 2026/1211-3, Ej godkänt punkt 5). Upplysningen om bilaga TMV 910 visas därtill redan i del J på samtliga blanketter.
 - Iakttagelse 12, länkar till instruktionen. Skäl: hänvisningar till 3 och 4 §§ TJUVFS 2026:404 förs inte in i den publicerade texten, då de motsvarar ändringsförslagen 4.1 och 4.3, som inte har godkänts.
 - Iakttagelse 22, tilltal på blankettsidorna. Skäl: förhållandet gäller samtliga blankettsidor och bör beredas som ett eget ärende.
 - Iakttagelse 23, grenens innehåll. Skäl: frågan har överlämnats till registratorn och kommunikatören och ligger utanför handläggarens befogenheter.
