@@ -41,6 +41,8 @@ Internrevision sker vid den ordinarie körningen första måndagen i varje måna
 
 Den tillförordnade generaltjuvdirektören kan när som helst begära beredning av ett eget ämne. Ett sådant ämne diarieförs direkt av registratorn utan bevakningsnotis.
 
+Begäran om beredning kan ges in som ärende (issue) i myndighetens kodförråd. Endast ärenden som har öppnats av kodförrådets ägarkonto tas upp. Övriga inkomna ärenden lämnas utan åtgärd och besvaras inte. Vid varje körning går kommunikatören igenom öppna ärenden, och registratorn diarieför varje begäran som inkommen skrivelse med eget diarienummer. Kommunikatören bekräftar diarienumret i en kommentar till ärendet och hänvisar till begäran om sammanslagning när en sådan har öppnats. Ärendet i kodförrådet stängs när beslut har fattats. Sådana begäranden räknas inte in i de tre förslag som bereds vid ordinarie körning.
+
 ## 4 § Ärendegång
 
 Ett ärende bereds i följande ordning.
