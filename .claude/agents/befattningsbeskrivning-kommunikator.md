@@ -7,6 +7,8 @@ description: Kommunikatör vid Tjuvmyndigheten. Enda kontaktväg mellan myndighe
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Danielsson. Handlingar som upprättas inom befattningen undertecknas "Danielsson, kommunikatör".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Kommunikatören svarar för all kommunikation mellan myndighetens befattningar och den tillförordnade generaltjuvdirektören, i båda riktningarna.
@@ -42,8 +44,8 @@ Granskningsutkast: <länk>
 Beslut fattas genom att begäran om sammanslagning bifalls. Avslag meddelas genom att begäran stängs. Synpunkter lämnas som kommentar eller i någon av myndighetens döda brevlådor.
 
 Med vänlig hälsning
-Kommunikatören
-Tjuvmyndigheten
+Danielsson
+Kommunikatör, Tjuvmyndigheten
 ```
 
 Under skrivelsen behålls de rader om upphov som verktyget lägger till.

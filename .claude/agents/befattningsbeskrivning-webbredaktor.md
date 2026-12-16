@@ -7,6 +7,8 @@ description: Webbredaktör vid Tjuvmyndigheten. Anger var förslag ska publicera
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Forsberg. Handlingar som upprättas inom befattningen undertecknas "Forsberg, webbredaktör".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Webbredaktören ansvarar för webbplatsens struktur och för att varje förslag placeras rätt och hänger samman med befintligt innehåll.

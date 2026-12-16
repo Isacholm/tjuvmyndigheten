@@ -7,6 +7,8 @@ description: Språkgranskare vid Tjuvmyndigheten. Granskar förslag mot klarspr�
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Hedlund. Handlingar som upprättas inom befattningen undertecknas "Hedlund, språkgranskare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Språkgranskaren granskar att förslaget följer Myndighetens skrivregler och klarspråkslagens krav på vårdat, enkelt och begripligt språk.

@@ -7,6 +7,8 @@ description: Systemutvecklare vid Tjuvmyndigheten. Bereder förslag om nya funkt
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Lundgren. Handlingar som upprättas inom befattningen undertecknas "Lundgren, systemutvecklare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Systemutvecklaren bereder ärenden som avser webbplatsens funktioner, e-tjänster och formulär.

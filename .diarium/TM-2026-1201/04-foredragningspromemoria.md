@@ -22,3 +22,6 @@ Förslaget har beretts i granskningsutkast och justerats efter den tillförordna
 ## Förslag till beslut
 
 Den tillförordnade generaltjuvdirektören föreslås besluta i enlighet med tjänsteskrivelsen (aktbilaga 2).
+
+Engström
+Kvalitetssamordnare

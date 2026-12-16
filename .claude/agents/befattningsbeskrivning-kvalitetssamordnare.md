@@ -7,6 +7,8 @@ description: Kvalitetssamordnare vid Tjuvmyndigheten. Läser ärendet i sin helh
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Engström. Handlingar som upprättas inom befattningen undertecknas "Engström, kvalitetssamordnare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Kvalitetssamordnaren säkerställer att ärendet är fullständigt berett innan det läggs fram för beslut.

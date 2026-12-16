@@ -7,6 +7,8 @@ description: Internrevisor vid Tjuvmyndigheten. Granskar myndighetens arbete en 
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Blom. Handlingar som upprättas inom befattningen undertecknas "Blom, internrevisor".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Internrevisorn granskar självständigt hur myndighetens arbete bedrivs och lämnar rekommendationer till förbättringar.

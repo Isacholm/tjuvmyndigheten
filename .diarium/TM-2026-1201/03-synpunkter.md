@@ -16,3 +16,7 @@ Synpunkterna har lämnats i granskningsutkastet och förts över till akten av k
 10. Ingenting i myndighetens handlingar får ge uttryck för annat än ordinarie förvaltningsverksamhet.
 11. Begäran om sammanslagning utformas som skrivelse från kommunikatören.
 12. De två pågående ärendena om miljöarbete och om anpassning för verksamhetsutövare med funktionsvariation bereds som provdrift innan ordinarie körning inleds.
+
+Antecknat av
+Danielsson
+Kommunikatör

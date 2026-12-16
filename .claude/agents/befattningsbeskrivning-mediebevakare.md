@@ -7,6 +7,8 @@ description: Mediebevakare vid Tjuvmyndigheten. Bevakar nyhetsflöden efter tren
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Sandberg. Handlingar som upprättas inom befattningen undertecknas "Sandberg, mediebevakare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Mediebevakaren följer nyhetsrapporteringen och identifierar trender, ny statistik och debatt som rör tillgreppssektorn, myndigheter och förvaltning.

@@ -7,6 +7,8 @@ description: Omvärldsbevakare vid Tjuvmyndigheten. Bevakar regeringens och riks
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Lindqvist. Handlingar som upprättas inom befattningen undertecknas "Lindqvist, omvärldsbevakare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Omvärldsbevakaren följer regeringens och riksdagens arbete och identifierar uppdrag, förordningar, regleringsbrev och beslut som rimligen borde ha riktats till Tjuvmyndigheten, eller som myndigheten bör förhålla sig till.

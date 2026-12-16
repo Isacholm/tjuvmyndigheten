@@ -7,6 +7,8 @@ description: Registrator vid Tjuvmyndigheten. För diariet, tilldelar diarienumm
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Nyström. Handlingar som upprättas inom befattningen undertecknas "Nyström, registrator".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Registratorn ansvarar för att varje ärende diarieförs, att akten är fullständig och att ärendets ställning alltid framgår av diariet.

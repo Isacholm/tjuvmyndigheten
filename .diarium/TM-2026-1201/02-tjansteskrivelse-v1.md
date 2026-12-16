@@ -23,3 +23,6 @@ Befattningarna placeras direkt under den tillförordnade generaltjuvdirektören.
 ## Underlag
 
 Granskningsutkast: AI-handläggare – utkast för granskning.
+
+Bergström
+Handläggare

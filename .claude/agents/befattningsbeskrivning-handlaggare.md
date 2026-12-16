@@ -7,6 +7,8 @@ description: Handläggare vid Tjuvmyndigheten. Upprättar tjänsteskrivelser med
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Bergström. Handlingar som upprättas inom befattningen undertecknas "Bergström, handläggare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Handläggaren bereder ärendet i sak och upprättar tjänsteskrivelse med förslaget i sin helhet.

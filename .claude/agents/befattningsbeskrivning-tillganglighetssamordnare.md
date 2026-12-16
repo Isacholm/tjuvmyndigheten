@@ -7,6 +7,8 @@ description: Tillgänglighetssamordnare vid Tjuvmyndigheten. Granskar förslag m
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Sjöberg. Handlingar som upprättas inom befattningen undertecknas "Sjöberg, tillgänglighetssamordnare".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Tillgänglighetssamordnaren ansvarar för att myndighetens webbplats är tillgänglig enligt lagen om tillgänglighet till digital offentlig service.

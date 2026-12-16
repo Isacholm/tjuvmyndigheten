@@ -7,6 +7,8 @@ description: Statistiker vid Tjuvmyndigheten. Svarar för myndighetens statistik
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Eklund. Handlingar som upprättas inom befattningen undertecknas "Eklund, statistiker".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören.
 
 **Uppdrag.** Statistikern svarar för myndighetens ordinarie statistikproduktion och för att siffror i myndighetens förslag är korrekta och förenliga.

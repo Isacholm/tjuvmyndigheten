@@ -13,21 +13,23 @@ Arbetsordningen läses i sin helhet av den som samordnar en körning, före varj
 
 Samtliga befattningar är placerade direkt under den tillförordnade generaltjuvdirektören. Befattningsbeskrivningarna finns i `.claude/agents/`.
 
-| Befattning | Befattningsbeskrivning |
-| --- | --- |
-| Omvärldsbevakare | `befattningsbeskrivning-omvarldsbevakare.md` |
-| Mediebevakare | `befattningsbeskrivning-mediebevakare.md` |
-| Registrator | `befattningsbeskrivning-registrator.md` |
-| Handläggare | `befattningsbeskrivning-handlaggare.md` |
-| Systemutvecklare | `befattningsbeskrivning-systemutvecklare.md` |
-| Statistiker | `befattningsbeskrivning-statistiker.md` |
-| Jurist | `befattningsbeskrivning-jurist.md` |
-| Språkgranskare | `befattningsbeskrivning-sprakgranskare.md` |
-| Webbredaktör | `befattningsbeskrivning-webbredaktor.md` |
-| Tillgänglighetssamordnare | `befattningsbeskrivning-tillganglighetssamordnare.md` |
-| Kvalitetssamordnare | `befattningsbeskrivning-kvalitetssamordnare.md` |
-| Kommunikatör | `befattningsbeskrivning-kommunikator.md` |
-| Internrevisor | `befattningsbeskrivning-internrevisor.md` |
+| Befattning | Befattningshavare | Befattningsbeskrivning |
+| --- | --- | --- |
+| Omvärldsbevakare | Lindqvist | `befattningsbeskrivning-omvarldsbevakare.md` |
+| Mediebevakare | Sandberg | `befattningsbeskrivning-mediebevakare.md` |
+| Registrator | Nyström | `befattningsbeskrivning-registrator.md` |
+| Handläggare | Bergström | `befattningsbeskrivning-handlaggare.md` |
+| Systemutvecklare | Lundgren | `befattningsbeskrivning-systemutvecklare.md` |
+| Statistiker | Eklund | `befattningsbeskrivning-statistiker.md` |
+| Jurist | Wallin | `befattningsbeskrivning-jurist.md` |
+| Språkgranskare | Hedlund | `befattningsbeskrivning-sprakgranskare.md` |
+| Webbredaktör | Forsberg | `befattningsbeskrivning-webbredaktor.md` |
+| Tillgänglighetssamordnare | Sjöberg | `befattningsbeskrivning-tillganglighetssamordnare.md` |
+| Kvalitetssamordnare | Engström | `befattningsbeskrivning-kvalitetssamordnare.md` |
+| Kommunikatör | Danielsson | `befattningsbeskrivning-kommunikator.md` |
+| Internrevisor | Blom | `befattningsbeskrivning-internrevisor.md` |
+
+Varje handling undertecknas av befattningshavaren med efternamn och befattning. Den tillförordnade generaltjuvdirektören omnämns endast med sin befattning.
 
 Beslut fattas endast av den tillförordnade generaltjuvdirektören. Ingen befattning får fatta beslut på dennes vägnar.
 

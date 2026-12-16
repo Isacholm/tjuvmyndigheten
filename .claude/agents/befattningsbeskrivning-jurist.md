@@ -7,6 +7,8 @@ description: Jurist vid Tjuvmyndigheten. Prövar förslag mot TJUVFS 2026:404 oc
 
 Dnr TM 2026/1201
 
+**Befattningshavare.** Wallin. Handlingar som upprättas inom befattningen undertecknas "Wallin, jurist".
+
 **Placering.** Tjänsten är placerad direkt under den tillförordnade generaltjuvdirektören. Placeringen gäller i avvaktan på att en rättsavdelning inrättas.
 
 **Uppdrag.** Juristen prövar att varje förslag är förenligt med förordningen (TJUVFS 2026:404) med instruktion för Tjuvmyndigheten och med de uppgifter som myndigheten tidigare har offentliggjort. Prövningen sker paragraf för paragraf.
