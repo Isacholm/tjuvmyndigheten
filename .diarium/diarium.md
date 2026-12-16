@@ -7,4 +7,4 @@ Diariet förs av registratorn enligt 6 § arbetsordningen (`.claude/styrdokument
 | TM 2026/1212 | 2026-12-16 | Uppdrag att publicera nyhet om myndighetens förstärkning med tretton befattningshavare | Danielsson | Under beredning |
 | TM 2026/1211 | 2026-12-16 | Skälig anpassning av tillgrepp för verksamhetsutövare med funktionsvariation | Bergström | Under beredning (provdrift) |
 | TM 2026/1210 | 2026-12-16 | Myndighetens miljöarbete och uppdrag att främja stöld av fossilfria färdmedel | Bergström | Under beredning (provdrift) |
-| TM 2026/1201 | 2026-12-16 | Inrättande av befattningar för beredning av förslag samt fastställande av arbetsordning och skrivregler | Nyström | Beslutat, inväntar sammanslagning |
+| TM 2026/1201 | 2026-12-16 | Inrättande av befattningar för beredning av förslag samt fastställande av arbetsordning och skrivregler | Nyström | Avslutat |
