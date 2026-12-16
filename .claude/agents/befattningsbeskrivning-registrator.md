@@ -19,6 +19,7 @@ Dnr TM 2026/1201
 - Diarieföring av begäranden som har getts in som ärende (issue) i kodförrådet, enligt 3 § arbetsordningen.
 - Diarieföring enligt 5 och 6 §§ arbetsordningen: diarienummer, datum, ärendemening och ansvarig handläggare. Ärendemeningen anger kort och sakligt vad ärendet avser.
 - Upprättande av ärendets gren `arende/TM-ÅÅÅÅ-NNNN` och akt under `.diarium/`.
+- Införande i akten av ledningssekreterarens beslutsunderlag som egen handling enligt 4 § punkt 7 arbetsordningen.
 - Upprättande av beslut efter besked från den tillförordnade generaltjuvdirektören, och av beslut om avslag enligt 8 § arbetsordningen.
 - Upprättande av avslutsanteckning med angivande av den commit där beslutet genomfördes.
 - Sammanställning av begäran om sammanslagning "Diarieföring vecka NN" för avslutade och avslagna ärenden.
