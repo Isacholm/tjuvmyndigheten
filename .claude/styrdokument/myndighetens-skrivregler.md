@@ -42,3 +42,4 @@ Skrivreglerna kompletteras löpande. När den tillförordnade generaltjuvdirekt�
 
 17. Ny text ska fungera i webbplatsens lägen Lättläst, Lyssna och Teckenspråk. Lättläst återger texten i större stil och annat typsnitt; någon särskild lättläst text skrivs inte.
 18. Efter varje textändring körs `node tools/teckensprak.mjs`.
+19. Handlingar betecknas med handlingstyp och aktbilaga, aldrig med versionsnummer. En tjänsteskrivelse som har upprättats efter återremiss eller synpunkter betecknas reviderad tjänsteskrivelse. Hänvisning sker i formen "den reviderade tjänsteskrivelsen (aktbilaga 10)". Detsamma gäller filnamn och commit-meddelanden.

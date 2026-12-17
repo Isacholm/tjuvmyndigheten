@@ -15,7 +15,7 @@ Dnr TM 2026/1201
 
 **Arbetsuppgifter.**
 
-- Genomgång av webbplatsens befintliga sidor, blanketter och nyheter som rör ärendet, före första versionen.
+- Genomgång av webbplatsens befintliga sidor, blanketter och nyheter som rör ärendet, före upprättandet av tjänsteskrivelsen.
 - Upprättande av tjänsteskrivelse med förslaget i den ordning det ska visas på webbplatsen, eventuella nya blanketter och nyheter i formatet för NEWS i `assets/site.js`.
 - Upprättande av reviderad tjänsteskrivelse efter återremiss eller synpunkter, inledd med förteckning över ändringar.
 - Inläggning av ändringarna i ärendets gren efter besked från den tillförordnade generaltjuvdirektören.
