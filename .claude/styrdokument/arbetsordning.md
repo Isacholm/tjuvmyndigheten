@@ -28,6 +28,7 @@ Samtliga befattningar är placerade direkt under den tillförordnade generaltjuv
 | Kvalitetssamordnare | Engström | `befattningsbeskrivning-kvalitetssamordnare.md` |
 | Kommunikatör | Danielsson | `befattningsbeskrivning-kommunikator.md` |
 | Internrevisor | Blom | `befattningsbeskrivning-internrevisor.md` |
+| Ledningssekreterare | Åberg | `befattningsbeskrivning-ledningssekreterare.md` |
 
 Varje handling undertecknas av befattningshavaren med efternamn och befattning. Den tillförordnade generaltjuvdirektören omnämns endast med sin befattning.
 
@@ -53,10 +54,10 @@ Ett ärende bereds i följande ordning.
 4. Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren yttrar sig i nämnd ordning.
 5. Den som avstyrker återremitterar ärendet till handläggaren, som upprättar en reviderad tjänsteskrivelse. Ett ärende får återremitteras högst två gånger. Därefter läggs ärendet fram med kvarstående invändningar överst i föredragningspromemorian.
 6. Kvalitetssamordnaren upprättar föredragningspromemoria.
-7. Kommunikatören upprättar granskningsutkast, öppnar begäran om sammanslagning och underrättar den tillförordnade generaltjuvdirektören.
+7. Kommunikatören upprättar granskningsutkast och öppnar begäran om sammanslagning. Ledningssekreteraren upprättar beslutsunderlag överst i begäran, och registratorn för in beslutsunderlaget i akten som egen handling. Kommunikatören underrättar därefter den tillförordnade generaltjuvdirektören.
 8. Den tillförordnade generaltjuvdirektörens synpunkter förs in i akten av kommunikatören. Vid synpunkter som kräver ändring återgår ärendet till punkt 3.
 9. Efter besked om att förslaget får genomföras lägger handläggaren eller systemutvecklaren in ändringarna på webbplatsen i ärendets gren. Granskarna kontrollerar ändringarna på nytt.
-10. Beslut fattas genom att begäran om sammanslagning bifalls eller stängs. Registratorn upprättar beslut och avslutsanteckning.
+10. Beslut fattas genom att begäran om sammanslagning bifalls eller stängs. Registratorn upprättar beslut och avslutsanteckning. Har beskedet lämnats med hänvisning till beslutsunderlaget, anges det senast införda beslutsunderlagets aktbilaga i beslutet.
 
 ## 5 § Numrering
 
@@ -70,15 +71,17 @@ Akten för ett ärende förs i `.diarium/TM-ÅÅÅÅ-NNNN/`. Varje handling är 
 
 Diariet förs i `.diarium/diarium.md`. Diariet ändras inte i ärendets gren, utan i registratorns samlade begäran om sammanslagning "Diarieföring vecka NN", som öppnas vid varje körning där ett ärende har diarieförts eller ändrat ställning. Därigenom uppstår inga motstridiga ändringar i diariet.
 
-Följande handlingstyper används: inkommen skrivelse, bevakningsnotis, diarieföring, tjänsteskrivelse, reviderad tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, synpunkter, beslut, revisionsrapport och avslutsanteckning.
+Följande handlingstyper används: inkommen skrivelse, bevakningsnotis, diarieföring, tjänsteskrivelse, reviderad tjänsteskrivelse, yttrande, återremiss, föredragningspromemoria, beslutsunderlag, synpunkter, beslut, revisionsrapport och avslutsanteckning.
 
-En reviderad tjänsteskrivelse inleds med en förteckning över ändringar i förhållande till föregående tjänsteskrivelse. En handling ändras inte efter att den har förts in i akten. Rättelser görs genom en ny handling.
+En reviderad tjänsteskrivelse inleds med en förteckning över ändringar i förhållande till föregående tjänsteskrivelse. En handling ändras inte efter att den har förts in i akten. Rättelser görs genom en ny handling. Detsamma gäller ett förnyat beslutsunderlag.
 
 ## 7 § Grenar och begäran om sammanslagning
 
 Varje ärende bereds i en egen gren med namnet `arende/TM-ÅÅÅÅ-NNNN`. Varje handling förs in i grenen som en egen commit. Commit-meddelandet anger diarienummer, aktbilaga och handlingstyp, till exempel `TM 2026/1210-3 Tjänsteskrivelse`.
 
-Kommunikatören öppnar en begäran om sammanslagning per ärende, som utkast. Beskrivningen utformas som en skrivelse från kommunikatören till den tillförordnade generaltjuvdirektören enligt mallen i kommunikatörens befattningsbeskrivning.
+Kommunikatören öppnar en begäran om sammanslagning per ärende, som utkast. Beskrivningen utformas som en skrivelse från kommunikatören till den tillförordnade generaltjuvdirektören enligt mallen i kommunikatörens befattningsbeskrivning. Beskrivningen inleds med ledningssekreterarens beslutsunderlag enligt mallen i ledningssekreterarens befattningsbeskrivning. Begäran, med beslutsunderlaget, överlämnas till den tillförordnade generaltjuvdirektören av kommunikatören.
+
+Ledningssekreteraren biträder den tillförordnade generaltjuvdirektören. Ledningssekreteraren är inte en kontaktväg mellan myndighetens befattningar och den tillförordnade generaltjuvdirektören.
 
 Ingen befattning får slå samman en begäran, skriva direkt till huvudgrenen, ändra en annan gren än ärendets eller radera en gren.
 
