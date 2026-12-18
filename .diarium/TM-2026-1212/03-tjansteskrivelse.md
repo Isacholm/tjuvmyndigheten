@@ -1,4 +1,4 @@
-# TM 2026/1212-3 Tjänsteskrivelse, version 1
+# TM 2026/1212-3 Tjänsteskrivelse
 
 Dnr: TM 2026/1212-3
 Datum: 2026-12-16
