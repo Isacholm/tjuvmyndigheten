@@ -153,6 +153,30 @@ const SERVICES = [
 ];
 
 const NEWS = [
+  { date: '2026-12-21', type: 'Pressmeddelande', title: 'Tjuvmyndigheten förstärks med tretton befattningshavare',
+    body: `<p>Tjuvmyndigheten har i december 2026 förstärkts med tretton befattningshavare. Befattningarna avser beredning av förslag till ändringar på myndighetens webbplats, till nya blanketter och e-tjänster samt till ändringar i myndighetens egna styrdokument.</p>
+      <p>Befattningarna har inrättats genom beslut av den tillförordnade generaltjuvdirektören. Samtliga befattningar har placerats direkt under den tillförordnade generaltjuvdirektören, utanför myndighetens avdelningar. Myndighetens indelning i avdelningar är oförändrad. Rekryteringen har genomförts inom ramen för befintliga anslag, och några löner har därmed inte betalats ut.</p>
+      <p>Förstärkningen innebär att varje förslag bereds i en fastställd ordning. Förslagen grundas på bevakning av regeringens och riksdagens arbete samt av nyhetsrapporteringen. Varje förslag diarieförs, bereds i sak och prövas därefter i tur och ordning mot myndighetens instruktion, mot myndighetens skrivregler, mot webbplatsens struktur och mot kraven på tillgänglighet. Ett fullständigt berett förslag läggs fram för beslut av den tillförordnade generaltjuvdirektören. Beredningen sker veckovis, och myndighetens arbete granskas därutöver av internrevisorn en gång i månaden. Förstärkningen påverkar inte handläggningstiden för ansökningar om inbrottstillstånd (<a href="tjanst.html?id=101">blankett TMV 101</a>).<sup>1</sup></p>
+      <p>– Myndigheten kan nu bereda varje förslag i sin helhet innan det läggs fram för beslut. Allmänheten kan därmed förvänta sig en mer förutsägbar och rättssäker beredning av ändringar på webbplatsen och i myndighetens blanketter och e-tjänster, säger Tjuvmyndighetens tillförordnade generaltjuvdirektör.</p>
+      <p>Befattningarna och deras ansvarsområden framgår av följande förteckning.</p>
+      <ul>
+        <li><strong>Omvärldsbevakare.</strong> Följer regeringens och riksdagens arbete och identifierar uppdrag, förordningar och beslut som myndigheten bör förhålla sig till.</li>
+        <li><strong>Mediebevakare.</strong> Följer nyhetsrapporteringen om trender, statistik och debatt som rör tillgreppssektorn och förvaltningen.</li>
+        <li><strong>Registrator.</strong> Diarieför myndighetens ärenden och ansvarar för att varje akt är fullständig och att varje ärendes ställning framgår av diariet.</li>
+        <li><strong>Handläggare.</strong> Bereder ärendena i sak och upprättar tjänsteskrivelser med förslag till text, nyheter och blanketter.</li>
+        <li><strong>Systemutvecklare.</strong> Bereder ärenden som avser webbplatsens funktioner, e-tjänster och formulär.</li>
+        <li><strong>Statistiker.</strong> Svarar för myndighetens statistikproduktion och för att siffrorna i myndighetens förslag är korrekta och förenliga med varandra.</li>
+        <li><strong>Jurist.</strong> Prövar varje förslag mot myndighetens instruktion (TJUVFS 2026:404) och mot de uppgifter som myndigheten tidigare har offentliggjort.</li>
+        <li><strong>Språkgranskare.</strong> Granskar att förslagen är skrivna på ett vårdat, enkelt och begripligt språk och följer myndighetens skrivregler.</li>
+        <li><strong>Webbredaktör.</strong> Ansvarar för webbplatsens struktur och för att varje förslag placeras rätt och hänger samman med befintligt innehåll.</li>
+        <li><strong>Tillgänglighetssamordnare.</strong> Ansvarar för att webbplatsen är tillgänglig enligt lagen om tillgänglighet till digital offentlig service.</li>
+        <li><strong>Kvalitetssamordnare.</strong> Säkerställer att varje ärende är fullständigt berett innan det läggs fram för beslut.</li>
+        <li><strong>Kommunikatör.</strong> Svarar för kommunikationen mellan myndighetens befattningar och den tillförordnade generaltjuvdirektören.</li>
+        <li><strong>Internrevisor.</strong> Granskar självständigt hur myndighetens arbete bedrivs och lämnar rekommendationer till förbättringar.</li>
+      </ul>
+      <p>Befattningshavarna fullgör, i likhet med myndighetens övriga anställda, sina arbetsuppgifter på distans och i mörker. Uppgift om befattningshavarnas arbetsplats lämnas inte ut.</p>
+      <p>Myndighetens <a href="om-myndigheten.html#jobb">rekrytering av handläggare till Inbrottskön</a> fortgår. De tretton befattningarna ingår inte i den rekryteringen.<sup>2</sup></p>
+      <p><small><sup>1</sup> Handläggningstiden för ansökningar om inbrottstillstånd uppgår tillfälligt till 14–22 månader.<br><sup>2</sup> Myndigheten söker för närvarande 340 handläggare till Inbrottskön.</small></p>` },
   { date: '2026-10-23', type: 'Pressmeddelande', title: 'Tjuvmyndigheten stärker samverkan med andra myndigheter',
     body: `<p>Tjuvmyndigheten har beslutat att inleda ett myndighetsövergripande samverkansarbete i syfte att förbättra informationsutbytet kring egendomsöverföringar.</p>
       <p>Beslutet har föranletts av att flera verksamhetsutövare har upplevt svårigheter i kontakten med Polismyndigheten.</p>
