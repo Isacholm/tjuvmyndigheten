@@ -82,9 +82,9 @@ h3 { font-size: 19px; margin: 24px 0 8px; color: var(--brand-dark); }
 .card h3 a:hover { text-decoration: underline; }
 .card p { margin: 0; font-size: 15px; color: var(--muted); }
 
-.cols { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; }
+.cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 40px; }
 @media (max-width: 760px) {
-  .cols { grid-template-columns: 1fr; gap: 0; }
+  .cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
   h1 { font-size: 28px; }
   form.search input { width: 160px; }
 }
