@@ -49,6 +49,9 @@ const SERVICES = [
   { id: '109', cat: 'tillstand', title: 'Ansök om tillstånd för tillgrepp ur kakburk', time: '6–8 veckor',
     desc: 'Ansökan om tillstånd att tillgripa kakor ur kakburk i hemmet, på arbetsplatsen eller i fikarum.',
     extra: '<p>Tillståndet omfattar kakor som förvaras i kakburk, på kakfat eller i kakask. För kakor som förvaras i skafferi erfordras <a href="tjanst.html?id=101">inbrottstillstånd</a> (TMV 101). Tillgrepp i fikarum på arbetsplatsen får endast ske under ordinarie fikatid.</p><p>Tillgrepp som genomförs utanför ordinarie kontorstid förutsätter därutöver <a href="tjanst.html?id=106">nattligt verksamhetstillstånd</a> (TMV 106).</p><p>Tillståndet omfattar högst en kaka per tillfälle. Den sista kakan omfattas inte av tillståndet.</p><p>Den som blir <a href="tjanst.html?id=403">fångad med fingrarna i kakburken</a> ska rapportera händelsen som en arbetsplatsolycka (TMV 403).</p>' },
+  { id: '110', cat: 'tillstand', title: 'Ansök om skälig anpassning av tillgrepp', time: '22 månader',
+    desc: 'Ansökan om skälig anpassning av myndighetens tilldelning, avseende tidpunkt i tillgreppskalendern eller urvalet av tillgreppsobjekt vid lottning.',
+    extra: '<p>Anpassningen avser myndighetens tilldelning av tillgreppsobjekt och schemaläggning i tillgreppskalendern. Tilldelningen sker genom lottning bland de tillgreppsobjekt som uppfyller myndighetens krav på tillgänglighet.</p><p>Den som har beviljats skälig anpassning kan begära utdrag ur förteckningen över tillgängliga tillgreppsobjekt på <a href="tjanst.html?id=807">blankett TMV 807</a>.</p>' },
 
   // Deklaration och redovisning
   { id: '301', cat: 'deklaration', title: 'Lämna stöldgodsdeklaration', time: '19 månader', start: 'stoldgodsdeklaration.html',
@@ -147,6 +150,9 @@ const SERVICES = [
   { id: '806', cat: 'ovrigt', title: 'Klaga hos Tjuvombudsmannen', time: '30 månader',
     desc: 'Avser den som anser sig ha blivit orättvist behandlad av myndigheten.',
     extra: '<p>Tjuvombudsmannen är en oberoende tillsynsfunktion som granskar att tjuvar behandlas rättvist av myndigheten. Tjuvombudsmannen saknar befogenhet att ändra myndighetens beslut.</p>' },
+  { id: '807', cat: 'ovrigt', title: 'Begär utdrag ur förteckning över tillgängliga tillgreppsobjekt', time: '16 månader',
+    desc: 'Begäran om utdrag ur myndighetens förteckning över tillgreppsobjekt som uppfyller myndighetens krav på tillgänglighet.',
+    extra: '<p>Utdraget lämnas i myndighetsläsbart format. Utdrag lämnas endast till den som har beviljats skälig anpassning enligt <a href="tjanst.html?id=110">blankett TMV 110</a>.</p>' },
   { id: '910', cat: 'ovrigt', title: 'Begär hjälp att fylla i blankett', time: '16 månader',
     desc: 'Begäran om hjälp vid ifyllande av blankett som har skrivits ut med teckenspråk eller i hörbart format.',
     extra: '<p>Bilaga TMV 910 fogas till den blankett som begäran avser.</p><p>Beviljad hjälp lämnas skriftligen, i myndighetsläsbart format. Blanketten som hjälpen avser anses inte ha inkommit förrän hjälpen har lämnats.</p>' },
@@ -250,7 +256,9 @@ const BLANKETT_RUTOR = {
         ['Form av hot som avses', 'text', 'Hot ska framföras på ett sakligt och respektfullt sätt.']],
   109: [['Antal kakor per tillfälle', 'text', 'Högst en (1). Den sista kakan omfattas inte av tillståndet.'],
         ['Kakburkens placering', 'check', ['Hemmet', 'Arbetsplatsen', 'Fikarum', 'Skafferi (kräver TMV 101)']]],
+  110: [['Anpassningen avser', 'check', ['Tidpunkt i tillgreppskalendern', 'Urval av tillgreppsobjekt vid lottning', 'Tidpunkt och urval']]],
   804: [['Relation till den som ska bestjälas', 'check', ['Släkt', 'Nära personligt förhållande', 'Ekonomiskt intresse', 'Bekant från tidigare tillgrepp']]],
+  807: [['Diarienummer för beslut om skälig anpassning', 'short']],
 };
 
 // Tjuvregistreringsnummer ska anges exakt som TRN 123-456. Returnerar de ändringar som krävs, tom lista om numret är korrekt.
@@ -560,7 +568,7 @@ function renderTimes(el) {
   el.innerHTML = `<div class="table-wrap"><table>
     <thead><tr><th>Blankett</th><th>Ärendetyp</th><th>Normal handläggningstid</th></tr></thead>
     <tbody>${rows.map((s) => `<tr><td><span class="tag">TMV ${s.id}</span></td><td><a href="${svcUrl(s)}">${s.title}</a></td><td>${s.time}</td></tr>`).join('')}</tbody>
-    <caption>Uppdaterad 1 oktober 2026. Handläggningstiden avser den tid det tar att avgöra 80 procent av ärendena. Övriga 20 procent avgörs inte.</caption>
+    <caption>Uppdaterad 19 december 2026. Handläggningstiden avser den tid det tar att avgöra 80 procent av ärendena. Övriga 20 procent avgörs inte.</caption>
   </table></div>`;
 }
 
