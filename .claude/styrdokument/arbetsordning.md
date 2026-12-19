@@ -42,7 +42,7 @@ Internrevision sker vid den ordinarie körningen första måndagen i varje måna
 
 Den tillförordnade generaltjuvdirektören kan när som helst begära beredning av ett eget ämne. Ett sådant ämne diarieförs direkt av registratorn utan bevakningsnotis.
 
-Begäran om beredning kan ges in som ärende (issue) i myndighetens kodförråd. Endast ärenden som har öppnats av kodförrådets ägarkonto tas upp. Övriga inkomna ärenden lämnas utan åtgärd och besvaras inte. Vid varje körning går kommunikatören igenom öppna ärenden, och registratorn diarieför varje begäran som inkommen skrivelse med eget diarienummer. Kommunikatören bekräftar diarienumret i en kommentar till ärendet och hänvisar till begäran om sammanslagning när en sådan har öppnats. Ärendet i kodförrådet stängs när beslut har fattats. Sådana begäranden räknas inte in i de tre förslag som bereds vid ordinarie körning.
+Begäran om beredning kan ges in som ärende (issue) i myndighetens kodförråd. Endast ärenden som har öppnats av kodförrådets ägarkonto tas upp, samt ärenden som har öppnats av annan och där den tillförordnade generaltjuvdirektören i en kommentar har medgett att ärendet tas upp. Övriga inkomna ärenden lämnas utan åtgärd och besvaras inte. Vid varje körning går kommunikatören igenom öppna ärenden, och registratorn diarieför varje begäran som inkommen skrivelse med eget diarienummer. Kommunikatören bekräftar diarienumret i en kommentar till ärendet och hänvisar till begäran om sammanslagning när en sådan har öppnats. Ärendet i kodförrådet stängs när beslut har fattats. Sådana begäranden räknas inte in i de tre förslag som bereds vid ordinarie körning.
 
 ## 4 § Ärendegång
 
@@ -56,8 +56,8 @@ Ett ärende bereds i följande ordning.
 6. Kvalitetssamordnaren upprättar föredragningspromemoria.
 7. Kommunikatören upprättar granskningsutkast och öppnar begäran om sammanslagning. Ledningssekreteraren upprättar beslutsunderlag överst i begäran, och registratorn för in beslutsunderlaget i akten som egen handling. Kommunikatören underrättar därefter den tillförordnade generaltjuvdirektören.
 8. Den tillförordnade generaltjuvdirektörens synpunkter förs in i akten av kommunikatören. Vid synpunkter som kräver ändring återgår ärendet till punkt 3.
-9. Efter besked om att förslaget får genomföras lägger handläggaren eller systemutvecklaren in ändringarna på webbplatsen i ärendets gren. Granskarna kontrollerar ändringarna på nytt.
-10. Beslut fattas genom att begäran om sammanslagning bifalls eller stängs. Registratorn upprättar beslut och avslutsanteckning. Har beskedet lämnats med hänvisning till beslutsunderlaget, anges det senast införda beslutsunderlagets aktbilaga i beslutet.
+9. Efter beslut lägger handläggaren eller systemutvecklaren in ändringarna på webbplatsen i en särskild gren `genomforande/TM-ÅÅÅÅ-NNNN`, som utgår från huvudgrenen. Granskarna kontrollerar ändringarna på nytt. Kommunikatören öppnar en begäran om genomförande, inledd med ledningssekreterarens beslutsunderlag.
+10. Beslut i ärendet fattas genom att begäran om sammanslagning av ärendets gren bifalls eller stängs. Ändringarna på webbplatsen genomförs genom att begäran om genomförande bifalls. Registratorn upprättar beslut och avslutsanteckning. Har beskedet lämnats med hänvisning till beslutsunderlaget, anges det senast införda beslutsunderlagets aktbilaga i beslutet.
 
 ## 5 § Numrering
 
@@ -78,6 +78,8 @@ En reviderad tjänsteskrivelse inleds med en förteckning över ändringar i fö
 ## 7 § Grenar och begäran om sammanslagning
 
 Varje ärende bereds i en egen gren med namnet `arende/TM-ÅÅÅÅ-NNNN`. Varje handling förs in i grenen som en egen commit. Commit-meddelandet anger diarienummer, aktbilaga och handlingstyp, till exempel `TM 2026/1210-3 Tjänsteskrivelse`.
+
+Varje ärende bereds i två begäranden om sammanslagning. Den första avser ärendets gren och innehåller endast akten med förslaget; den innehåller inga ändringar på webbplatsen. Den andra avser genomförandet enligt 4 § punkt 9 och öppnas först efter beslut. Detta gäller även ärenden som har inkommit som ärende (issue) i kodförrådet.
 
 Kommunikatören öppnar en begäran om sammanslagning per ärende, som utkast. Beskrivningen utformas som en skrivelse från kommunikatören till den tillförordnade generaltjuvdirektören enligt mallen i kommunikatörens befattningsbeskrivning. Beskrivningen inleds med ledningssekreterarens beslutsunderlag enligt mallen i ledningssekreterarens befattningsbeskrivning. Begäran, med beslutsunderlaget, överlämnas till den tillförordnade generaltjuvdirektören av kommunikatören.
 
