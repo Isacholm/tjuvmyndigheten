@@ -35,7 +35,7 @@ Mätning: internrevisorn jämför antal lästa enheter per befattning och ärend
 
 ### Åtgärd 2. Begränsad läsning av akten
 
-Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren läser endast tjänsteskrivelsen, eller den senaste reviderade tjänsteskrivelsen, samt Myndighetens skrivregler och sammandraget. Endast kvalitetssamordnaren och kommunikatören (ledningssekreteraren) läser hela akten. Befattningsbeskrivningarna ändras i enlighet härmed.
+Juristen, språkgranskaren, webbredaktören och tillgänglighetssamordnaren läser endast tjänsteskrivelsen, eller den senaste reviderade tjänsteskrivelsen, samt Myndighetens skrivregler och sammandraget. Endast kvalitetssamordnaren och ledningssekreteraren läser hela akten. Befattningsbeskrivningarna ändras i enlighet härmed.
 
 Förväntad besparing: cirka 50 000–100 000 enheter per ärende, och mer i ärenden med återremiss.
 
@@ -51,7 +51,7 @@ I varje befattningsbeskrivnings frontmatter införs fältet `model:` enligt föl
 | `sonnet` | språkgranskare, webbredaktör, tillgänglighetssamordnare, statistiker, kommunikatör, ledningssekreterare |
 | starkaste modellen (`opus`) | jurist, handläggare, systemutvecklare, kvalitetssamordnare, internrevisor |
 
-Befattningar med rutinmässiga uppgifter tilldelas därmed lättare beräkningsmodeller. Befattningar som prövar förslag i sak, upprättar förslag eller granskar myndighetens arbete behåller den starkaste beräkningsmodellen. Ledningssekreterare finns inte som befattning i 2 § arbetsordningen; fältet införs för den befattningen när en befattningsbeskrivning har upprättats.
+Befattningar med rutinmässiga uppgifter tilldelas därmed lättare beräkningsmodeller. Befattningar som prövar förslag i sak, upprättar förslag eller granskar myndighetens arbete behåller den starkaste beräkningsmodellen.
 
 Förväntad besparing: förbrukningen i enheter påverkas begränsat, men kostnaden per enhet för de nio befattningar som byter modell minskar väsentligt. Den sammanlagda kostnadsminskningen uppskattas till 15–25 procent av utgångsvärdet.
 
@@ -87,7 +87,6 @@ Förslaget innebär inga ändringar på webbplatsen, inga nya blanketter och ing
 
 - Sammandragets innehåll och omfattning om högst cirka 4 KB.
 - Fördelningen av beräkningsmodeller per befattning.
-- Att kommunikatören läser hela akten i egenskap av ledningssekreterare, då befattningen ledningssekreterare saknas i 2 § arbetsordningen.
 - Gränsen om 15 iakttagelser per yttrande och tio rader för yttrande utan erinran.
 - De uppskattade besparingarna per åtgärd.
 
