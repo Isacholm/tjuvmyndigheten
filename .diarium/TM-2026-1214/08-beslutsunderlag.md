@@ -11,7 +11,7 @@ För beslut:
 1. Målet och besparingsuppskattningarna. Rekommendation: bifall. Målet om 350 000 enheter per ärende motsvarar halvering endast av det övre utgångsvärdet, och förslaget är att målet behålls som fasta värden med den förklaringen och att internrevisorn fastställer faktiskt utgångsvärde vid första uppföljningen.
 2. Ändring av internrevisorns befattningsbeskrivning (13 §). Rekommendation: bifall. Fältet `model:` och uppföljningsuppgiften har angetts av den tillförordnade generaltjuvdirektören och övriga ändringar föreslås av handläggaren, vilket förenas med 13 § när uppgifterna redovisas var för sig.
 3. Fördelning av beräkningsmodeller per befattning. Rekommendation: bifall. Ingen granskare har invänt, och befattningar som prövar, upprättar eller granskar behåller den starkaste modellen.
-4. Sammandragets innehåll och omfattning. Rekommendation: bifall. Utkastet finns inte i akten, varför bifallet förutsätter att det förs in och rättas enligt villkoren och därefter kontrolleras på nytt av granskarna.
+4. Sammandragets innehåll och omfattning. Rekommendation: bifall. Utkastet har förts in i akten som aktbilaga 9 och rättas enligt villkoren innan det kontrolleras på nytt av granskarna vid genomförandet.
 5. Gränsen om 15 iakttagelser per yttrande och tio rader vid yttrande utan erinran. Rekommendation: bifall. Ingen granskare har invänt, och yttrandena i ärendet innehåller vardera sex iakttagelser.
 
 Övriga punkter (15) föreslås godkännas i sin helhet.
