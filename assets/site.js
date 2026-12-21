@@ -49,6 +49,9 @@ const SERVICES = [
   { id: '109', cat: 'tillstand', title: 'Ansök om tillstånd för tillgrepp ur kakburk', time: '6–8 veckor',
     desc: 'Ansökan om tillstånd att tillgripa kakor ur kakburk i hemmet, på arbetsplatsen eller i fikarum.',
     extra: '<p>Tillståndet omfattar kakor som förvaras i kakburk, på kakfat eller i kakask. För kakor som förvaras i skafferi erfordras <a href="tjanst.html?id=101">inbrottstillstånd</a> (TMV 101). Tillgrepp i fikarum på arbetsplatsen får endast ske under ordinarie fikatid.</p><p>Tillgrepp som genomförs utanför ordinarie kontorstid förutsätter därutöver <a href="tjanst.html?id=106">nattligt verksamhetstillstånd</a> (TMV 106).</p><p>Tillståndet omfattar högst en kaka per tillfälle. Den sista kakan omfattas inte av tillståndet.</p><p>Den som blir <a href="tjanst.html?id=403">fångad med fingrarna i kakburken</a> ska rapportera händelsen som en arbetsplatsolycka (TMV 403).</p>' },
+  { id: '110', cat: 'tillstand', title: 'Ansök om skälig anpassning av tillgrepp', time: '22 månader',
+    desc: 'Ansökan om skälig anpassning av myndighetens tilldelning, avseende tidpunkt i tillgreppskalendern eller urvalet av tillgreppsobjekt vid lottning.',
+    extra: '<p>Anpassningen avser myndighetens tilldelning av tillgreppsobjekt och schemaläggning i tillgreppskalendern. Tilldelningen sker genom lottning bland de tillgreppsobjekt som uppfyller myndighetens krav på tillgänglighet.</p><p>Den som har beviljats skälig anpassning kan begära utdrag ur förteckningen över tillgängliga tillgreppsobjekt på <a href="tjanst.html?id=807">blankett TMV 807</a>.</p>' },
 
   // Deklaration och redovisning
   { id: '301', cat: 'deklaration', title: 'Lämna stöldgodsdeklaration', time: '19 månader', start: 'stoldgodsdeklaration.html',
@@ -147,12 +150,39 @@ const SERVICES = [
   { id: '806', cat: 'ovrigt', title: 'Klaga hos Tjuvombudsmannen', time: '30 månader',
     desc: 'Avser den som anser sig ha blivit orättvist behandlad av myndigheten.',
     extra: '<p>Tjuvombudsmannen är en oberoende tillsynsfunktion som granskar att tjuvar behandlas rättvist av myndigheten. Tjuvombudsmannen saknar befogenhet att ändra myndighetens beslut.</p>' },
+  { id: '807', cat: 'ovrigt', title: 'Begär utdrag ur förteckning över tillgängliga tillgreppsobjekt', time: '16 månader',
+    desc: 'Begäran om utdrag ur myndighetens förteckning över tillgreppsobjekt som uppfyller myndighetens krav på tillgänglighet.',
+    extra: '<p>Utdraget lämnas i myndighetsläsbart format. Utdrag lämnas endast till den som har beviljats skälig anpassning enligt <a href="tjanst.html?id=110">blankett TMV 110</a>.</p>' },
   { id: '910', cat: 'ovrigt', title: 'Begär hjälp att fylla i blankett', time: '16 månader',
     desc: 'Begäran om hjälp vid ifyllande av blankett som har skrivits ut med teckenspråk eller i hörbart format.',
     extra: '<p>Bilaga TMV 910 fogas till den blankett som begäran avser.</p><p>Beviljad hjälp lämnas skriftligen, i myndighetsläsbart format. Blanketten som hjälpen avser anses inte ha inkommit förrän hjälpen har lämnats.</p>' },
 ];
 
 const NEWS = [
+  { date: '2026-12-21', type: 'Pressmeddelande', title: 'Tjuvmyndigheten förstärks med tretton befattningshavare',
+    body: `<p>Tjuvmyndigheten har i december 2026 förstärkts med tretton befattningshavare. Befattningarna avser beredning av förslag till ändringar på myndighetens webbplats, till nya blanketter och e-tjänster samt till ändringar i myndighetens egna styrdokument.</p>
+      <p>Befattningarna har inrättats genom beslut av den tillförordnade generaltjuvdirektören. Samtliga befattningar har placerats direkt under den tillförordnade generaltjuvdirektören, utanför myndighetens avdelningar. Myndighetens indelning i avdelningar är oförändrad. Rekryteringen har genomförts inom ramen för befintliga anslag, och några löner har därmed inte betalats ut.</p>
+      <p>Förstärkningen innebär att varje förslag bereds i en fastställd ordning. Förslagen grundas på bevakning av regeringens och riksdagens arbete samt av nyhetsrapporteringen. Varje förslag diarieförs, bereds i sak och prövas därefter i tur och ordning mot myndighetens instruktion, mot myndighetens skrivregler, mot webbplatsens struktur och mot kraven på tillgänglighet. Ett fullständigt berett förslag läggs fram för beslut av den tillförordnade generaltjuvdirektören. Beredningen sker veckovis, och myndighetens arbete granskas därutöver av internrevisorn en gång i månaden. Förstärkningen påverkar inte handläggningstiden för ansökningar om inbrottstillstånd (<a href="tjanst.html?id=101">blankett TMV 101</a>).<sup>1</sup></p>
+      <p>– Myndigheten kan nu bereda varje förslag i sin helhet innan det läggs fram för beslut. Allmänheten kan därmed förvänta sig en mer förutsägbar och rättssäker beredning av ändringar på webbplatsen och i myndighetens blanketter och e-tjänster, säger Tjuvmyndighetens tillförordnade generaltjuvdirektör.</p>
+      <p>Befattningarna och deras ansvarsområden framgår av följande förteckning.</p>
+      <ul>
+        <li><strong>Omvärldsbevakare.</strong> Följer regeringens och riksdagens arbete och identifierar uppdrag, förordningar och beslut som myndigheten bör förhålla sig till.</li>
+        <li><strong>Mediebevakare.</strong> Följer nyhetsrapporteringen om trender, statistik och debatt som rör tillgreppssektorn och förvaltningen.</li>
+        <li><strong>Registrator.</strong> Diarieför myndighetens ärenden och ansvarar för att varje akt är fullständig och att varje ärendes ställning framgår av diariet.</li>
+        <li><strong>Handläggare.</strong> Bereder ärendena i sak och upprättar tjänsteskrivelser med förslag till text, nyheter och blanketter.</li>
+        <li><strong>Systemutvecklare.</strong> Bereder ärenden som avser webbplatsens funktioner, e-tjänster och formulär.</li>
+        <li><strong>Statistiker.</strong> Svarar för myndighetens statistikproduktion och för att siffrorna i myndighetens förslag är korrekta och förenliga med varandra.</li>
+        <li><strong>Jurist.</strong> Prövar varje förslag mot myndighetens instruktion (TJUVFS 2026:404) och mot de uppgifter som myndigheten tidigare har offentliggjort.</li>
+        <li><strong>Språkgranskare.</strong> Granskar att förslagen är skrivna på ett vårdat, enkelt och begripligt språk och följer myndighetens skrivregler.</li>
+        <li><strong>Webbredaktör.</strong> Ansvarar för webbplatsens struktur och för att varje förslag placeras rätt och hänger samman med befintligt innehåll.</li>
+        <li><strong>Tillgänglighetssamordnare.</strong> Ansvarar för att webbplatsen är tillgänglig enligt lagen om tillgänglighet till digital offentlig service.</li>
+        <li><strong>Kvalitetssamordnare.</strong> Säkerställer att varje ärende är fullständigt berett innan det läggs fram för beslut.</li>
+        <li><strong>Kommunikatör.</strong> Svarar för kommunikationen mellan myndighetens befattningar och den tillförordnade generaltjuvdirektören.</li>
+        <li><strong>Internrevisor.</strong> Granskar självständigt hur myndighetens arbete bedrivs och lämnar rekommendationer till förbättringar.</li>
+      </ul>
+      <p>Befattningshavarna fullgör, i likhet med myndighetens övriga anställda, sina arbetsuppgifter på distans och i mörker. Uppgift om befattningshavarnas arbetsplats lämnas inte ut.</p>
+      <p>Myndighetens <a href="om-myndigheten.html#jobb">rekrytering av handläggare till Inbrottskön</a> fortgår. De tretton befattningarna ingår inte i den rekryteringen.<sup>2</sup></p>
+      <p><small><sup>1</sup> Handläggningstiden för ansökningar om inbrottstillstånd uppgår tillfälligt till 14–22 månader.<br><sup>2</sup> Myndigheten söker för närvarande 340 handläggare till Inbrottskön.</small></p>` },
   { date: '2026-10-23', type: 'Pressmeddelande', title: 'Tjuvmyndigheten stärker samverkan med andra myndigheter',
     body: `<p>Tjuvmyndigheten har beslutat att inleda ett myndighetsövergripande samverkansarbete i syfte att förbättra informationsutbytet kring egendomsöverföringar.</p>
       <p>Beslutet har föranletts av att flera verksamhetsutövare har upplevt svårigheter i kontakten med Polismyndigheten.</p>
@@ -226,7 +256,9 @@ const BLANKETT_RUTOR = {
         ['Form av hot som avses', 'text', 'Hot ska framföras på ett sakligt och respektfullt sätt.']],
   109: [['Antal kakor per tillfälle', 'text', 'Högst en (1). Den sista kakan omfattas inte av tillståndet.'],
         ['Kakburkens placering', 'check', ['Hemmet', 'Arbetsplatsen', 'Fikarum', 'Skafferi (kräver TMV 101)']]],
+  110: [['Anpassningen avser', 'check', ['Tidpunkt i tillgreppskalendern', 'Urval av tillgreppsobjekt vid lottning', 'Tidpunkt och urval']]],
   804: [['Relation till den som ska bestjälas', 'check', ['Släkt', 'Nära personligt förhållande', 'Ekonomiskt intresse', 'Bekant från tidigare tillgrepp']]],
+  807: [['Diarienummer för beslut om skälig anpassning', 'short']],
 };
 
 // Tjuvregistreringsnummer ska anges exakt som TRN 123-456. Returnerar de ändringar som krävs, tom lista om numret är korrekt.
@@ -536,7 +568,7 @@ function renderTimes(el) {
   el.innerHTML = `<div class="table-wrap"><table>
     <thead><tr><th>Blankett</th><th>Ärendetyp</th><th>Normal handläggningstid</th></tr></thead>
     <tbody>${rows.map((s) => `<tr><td><span class="tag">TMV ${s.id}</span></td><td><a href="${svcUrl(s)}">${s.title}</a></td><td>${s.time}</td></tr>`).join('')}</tbody>
-    <caption>Uppdaterad 1 oktober 2026. Handläggningstiden avser den tid det tar att avgöra 80 procent av ärendena. Övriga 20 procent avgörs inte.</caption>
+    <caption>Uppdaterad 19 december 2026. Handläggningstiden avser den tid det tar att avgöra 80 procent av ärendena. Övriga 20 procent avgörs inte.</caption>
   </table></div>`;
 }
 
